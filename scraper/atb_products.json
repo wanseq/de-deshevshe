@@ -165,17 +165,6 @@
     "url": "https://www.atbmarket.com/product/tomati-cerri-500g300g-rozumnij-vibir"
   },
   {
-    "name": "Банан",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 64.9,
-    "old_price": 79.9,
-    "discount_percent": 19,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/18797/catalog_list_18797.jpg",
-    "url": "https://www.atbmarket.com/product/banan-1-gat"
-  },
-  {
     "name": "Гранат",
     "unit": "за кг",
     "category": "Овочі та фрукти",
@@ -253,6 +242,28 @@
     "url": "https://www.atbmarket.com/product/abluko-red-cif-1-gat"
   },
   {
+    "name": "Апельсин",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 74.95,
+    "old_price": 85.9,
+    "discount_percent": 13,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/87/catalog_list_87.jpg",
+    "url": "https://www.atbmarket.com/product/apelsin-vag-1-gat"
+  },
+  {
+    "name": "Помело",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 87.95,
+    "old_price": 98.95,
+    "discount_percent": 11,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/4624/catalog_list_4624.jpg",
+    "url": "https://www.atbmarket.com/product/pomelo-1-gat"
+  },
+  {
     "name": "Грейпфрут",
     "unit": "за кг",
     "category": "Овочі та фрукти",
@@ -262,17 +273,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/5/catalog_list_5.jpg",
     "url": "https://www.atbmarket.com/product/grejpfrut-1gat"
-  },
-  {
-    "name": "Виноград синій",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 99.89,
-    "old_price": 109.95,
-    "discount_percent": 9,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/6515/catalog_list_6515.jpg",
-    "url": "https://www.atbmarket.com/product/vinograd-sinij-1-gat"
   },
   {
     "name": "Перець солодкий червоний",
@@ -286,15 +286,15 @@
     "url": "https://www.atbmarket.com/product/perec-solodkij-cervonij-1-gat"
   },
   {
-    "name": "Авокадо Хаас вагове 1 гат",
+    "name": "Мандарини",
     "unit": "за кг",
     "category": "Овочі та фрукти",
-    "price": 189.95,
-    "old_price": 199.95,
-    "discount_percent": 5,
+    "price": 79.9,
+    "old_price": 85.95,
+    "discount_percent": 7,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/6651/catalog_list_6651.jpg",
-    "url": "https://www.atbmarket.com/product/avokado-haas-vagove-1-gat"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/19437/catalog_list_19437.jpg",
+    "url": "https://www.atbmarket.com/product/mandarini-1gat"
   },
   {
     "name": "Манго 100 г Своя Лінія сушене м/уп",
@@ -339,6 +339,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/19441/catalog_list_19441.png",
     "url": "https://www.atbmarket.com/product/abluko-gala-1-gat"
+  },
+  {
+    "name": "Банан",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 77.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/18797/catalog_list_18797.jpg",
+    "url": "https://www.atbmarket.com/product/banan-1-gat"
   },
   {
     "name": "Яблуко Сортове 1 гат.",
@@ -443,7 +454,7 @@
     "name": "Буряк 1 гат",
     "unit": "за кг",
     "category": "Овочі та фрукти",
-    "price": 24.89,
+    "price": 25.89,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
@@ -517,6 +528,17 @@
     "url": "https://www.atbmarket.com/product/tomati-teplicni-1-gatunok"
   },
   {
+    "name": "Ядра 150 г День у День бобів арахісу несмажені м/уп",
+    "unit": "",
+    "category": "Овочі та фрукти",
+    "price": 54.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128019/catalog_list_128019.jpg",
+    "url": "https://www.atbmarket.com/product/adra-150-g-den-u-den-bobiv-arahisu-nesmazeni-mup"
+  },
+  {
     "name": "Ядра 125 г День у День бoбів арахісу смажені бланшировані м/уп",
     "unit": "",
     "category": "Овочі та фрукти",
@@ -537,6 +559,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/114755/catalog_list_114755.png",
     "url": "https://www.atbmarket.com/product/vinograd-bilij-500-g-fas-1-gat"
+  },
+  {
+    "name": "Мікс-салат \"Вітамінний коктейль\" 125 гр",
+    "unit": "",
+    "category": "Овочі та фрукти",
+    "price": 84.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/114753/catalog_list_114753.png",
+    "url": "https://www.atbmarket.com/product/miks-salat-vitaminnij-koktejl-125-gr"
   },
   {
     "name": "Манго 200 г Зіба шматочками м/уп",
@@ -781,6 +814,17 @@
     "url": "https://www.atbmarket.com/product/adra-75g-svoa-linia-gorihiv-kesu-nesmazeni"
   },
   {
+    "name": "Петрушка 30 г. шт. 1 гат.",
+    "unit": "",
+    "category": "Овочі та фрукти",
+    "price": 18.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/60613/catalog_list_60613.png",
+    "url": "https://www.atbmarket.com/product/petruska-30-g-st-1-gat"
+  },
+  {
     "name": "Салат 250 г Своя лінія з морських водоростей Чука пл/уп",
     "unit": "",
     "category": "Овочі та фрукти",
@@ -883,7 +927,7 @@
     "name": "Томат червоний коктейльний 0,5 кг 1 гат",
     "unit": "",
     "category": "Овочі та фрукти",
-    "price": 128.9,
+    "price": 139.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
@@ -938,7 +982,7 @@
     "name": "Мандарин Нова",
     "unit": "за кг",
     "category": "Овочі та фрукти",
-    "price": 85.95,
+    "price": 89.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
@@ -968,6 +1012,61 @@
     "url": "https://www.atbmarket.com/product/limon-majer-1-gat"
   },
   {
+    "name": "Авокадо Хаас вагове 1 гат",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 214.95,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/6651/catalog_list_6651.jpg",
+    "url": "https://www.atbmarket.com/product/avokado-haas-vagove-1-gat"
+  },
+  {
+    "name": "Виноград синій",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 119.95,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/6515/catalog_list_6515.jpg",
+    "url": "https://www.atbmarket.com/product/vinograd-sinij-1-gat"
+  },
+  {
+    "name": "Банан бебі 1 гат",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 159.95,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/6105/catalog_list_6105.jpg",
+    "url": "https://www.atbmarket.com/product/banan-bebi-1-gat"
+  },
+  {
+    "name": "Томат Черрі 250гр",
+    "unit": "",
+    "category": "Овочі та фрукти",
+    "price": 79.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/5327/catalog_list_5327.jpg",
+    "url": "https://www.atbmarket.com/product/tomat-cerri-250gr"
+  },
+  {
+    "name": "Салат Айсберг 1 гат",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 189.89,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/5249/catalog_list_5249.jpg",
+    "url": "https://www.atbmarket.com/product/salat-ajsberg-1-gat"
+  },
+  {
     "name": "М’ята 50г шт. 1 гат",
     "unit": "",
     "category": "Овочі та фрукти",
@@ -988,17 +1087,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/4633/catalog_list_4633.jpg",
     "url": "https://www.atbmarket.com/product/korin-imbira-1-gat"
-  },
-  {
-    "name": "Помело",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 98.95,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/4624/catalog_list_4624.jpg",
-    "url": "https://www.atbmarket.com/product/pomelo-1-gat"
   },
   {
     "name": "Яблуко Екстра 4 шт 1 гат",
@@ -1048,7 +1136,7 @@
     "name": "Томати коктейльні 1 гат",
     "unit": "за кг",
     "category": "Овочі та фрукти",
-    "price": 249.89,
+    "price": 259.89,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
@@ -1114,12 +1202,23 @@
     "name": "Мандарин Муркотт 1 гат",
     "unit": "за кг",
     "category": "Овочі та фрукти",
-    "price": 84.95,
+    "price": 89.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/366/catalog_list_366.png",
     "url": "https://www.atbmarket.com/product/mandarin-murkott-1-gat"
+  },
+  {
+    "name": "Огірки тепличні",
+    "unit": "за кг",
+    "category": "Овочі та фрукти",
+    "price": 199.89,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/10/catalog_list_10.jpg",
+    "url": "https://www.atbmarket.com/product/ogirki-teplicni-1gat"
   },
   {
     "name": "Гриби Печериці",
@@ -1144,39 +1243,6 @@
     "url": "https://www.atbmarket.com/product/kivi-cervone-fas-1-gat"
   },
   {
-    "name": "Апельсин",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 74.95,
-    "old_price": 85.9,
-    "discount_percent": 13,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/87/catalog_list_87.jpg",
-    "url": "https://www.atbmarket.com/product/apelsin-vag-1-gat"
-  },
-  {
-    "name": "Мандарини",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 79.9,
-    "old_price": 85.95,
-    "discount_percent": 7,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/19437/catalog_list_19437.jpg",
-    "url": "https://www.atbmarket.com/product/mandarini-1gat"
-  },
-  {
-    "name": "Мікс-салат \"Вітамінний коктейль\" 125 гр",
-    "unit": "",
-    "category": "Овочі та фрукти",
-    "price": 84.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/114753/catalog_list_114753.png",
-    "url": "https://www.atbmarket.com/product/miks-salat-vitaminnij-koktejl-125-gr"
-  },
-  {
     "name": "Авокадо хаас Ready to Eat 2 шт. 1 гат.",
     "unit": "",
     "category": "Овочі та фрукти",
@@ -1186,17 +1252,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/114211/catalog_list_114211.jpg",
     "url": "https://www.atbmarket.com/product/avokado-haas-ready-to-eat-2-st-1-gat"
-  },
-  {
-    "name": "Петрушка 30 г. шт. 1 гат.",
-    "unit": "",
-    "category": "Овочі та фрукти",
-    "price": 18.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/60613/catalog_list_60613.png",
-    "url": "https://www.atbmarket.com/product/petruska-30-g-st-1-gat"
   },
   {
     "name": "Апельсин Іспанія 1 гат.",
@@ -1210,59 +1265,15 @@
     "url": "https://www.atbmarket.com/product/apelsin-ekstra"
   },
   {
-    "name": "Свiтi",
+    "name": "Цибуля біла Стерлінг 1 гат",
     "unit": "за кг",
     "category": "Овочі та фрукти",
-    "price": 139.95,
+    "price": 30.95,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/18459/catalog_list_18459.jpg",
-    "url": "https://www.atbmarket.com/product/sviti-1-gat"
-  },
-  {
-    "name": "Банан бебі 1 гат",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 159.95,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/6105/catalog_list_6105.jpg",
-    "url": "https://www.atbmarket.com/product/banan-bebi-1-gat"
-  },
-  {
-    "name": "Томат Черрі 250гр",
-    "unit": "",
-    "category": "Овочі та фрукти",
-    "price": 74.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/5327/catalog_list_5327.jpg",
-    "url": "https://www.atbmarket.com/product/tomat-cerri-250gr"
-  },
-  {
-    "name": "Салат Айсберг 1 гат",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 189.89,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/5249/catalog_list_5249.jpg",
-    "url": "https://www.atbmarket.com/product/salat-ajsberg-1-gat"
-  },
-  {
-    "name": "Огірки тепличні",
-    "unit": "за кг",
-    "category": "Овочі та фрукти",
-    "price": 194.89,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/10/catalog_list_10.jpg",
-    "url": "https://www.atbmarket.com/product/ogirki-teplicni-1gat"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/6517/catalog_list_6517.jpg",
+    "url": "https://www.atbmarket.com/product/cibula-bila-sterling-1-gat"
   },
   {
     "name": "Локшина 65 г Glads рисова з соусом ФО БО м/уп",
@@ -1694,6 +1705,17 @@
     "url": "https://www.atbmarket.com/product/ketcup-350g-cumak-lagidnij-dpak"
   },
   {
+    "name": "Кетчуп 350г Чумак До шашлику д/пак",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 37.5,
+    "old_price": 53.9,
+    "discount_percent": 30,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/89021/catalog_list_89021.jpg",
+    "url": "https://www.atbmarket.com/product/ketcup-350g-cumak-do-sasliku-dpak"
+  },
+  {
     "name": "Кетчуп 250 г Своя лінія Лагідний д/пак",
     "unit": "",
     "category": "Бакалія",
@@ -1747,6 +1769,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/23603/catalog_list_23603.png",
     "url": "https://www.atbmarket.com/product/ogirki-300-g-veres-posolski-pikantni-kornisoni"
+  },
+  {
+    "name": "Томатна паста 300 г Чумак 25% ск/б",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 63.9,
+    "old_price": 91.7,
+    "discount_percent": 30,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/57367/catalog_list_57367.png",
+    "url": "https://www.atbmarket.com/product/tomatna-pasta-300-g-cumak-25-skb"
   },
   {
     "name": "Оливки зелені 185 г Своя Лінія",
@@ -2220,6 +2253,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/33763/catalog_list_33763.jpg",
     "url": "https://www.atbmarket.com/product/majoneznij-sous-300-g-sedro-stolovij-nizkokalorijnij-salatnij-30"
+  },
+  {
+    "name": "Суміш зелені 10 г Своя лінія цибуля зелена кріп петрушка сушена подрібнена м/уп",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 10.6,
+    "old_price": 13.7,
+    "discount_percent": 23,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/66847/catalog_list_66847.png",
+    "url": "https://www.atbmarket.com/product/sumis-zeleni-10-g-svoa-linia-cibula-zelena-krip-petruska-susena-podribnena-mup"
   },
   {
     "name": "Майонез 0,5 кг Щедро Провансаль 67% д/пак",
@@ -3476,6 +3520,17 @@
     "url": "https://www.atbmarket.com/product/olia-09l-cumak-zolota-sonasnikova-rafinovana"
   },
   {
+    "name": "Консерви 325г Своя лінія Курица у власному соку безкісткове",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 113.3,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128009/catalog_list_128009.jpg",
+    "url": "https://www.atbmarket.com/product/konservi-325g-svoa-linia-kurica-u-vlasnomu-soku-bezkistkove"
+  },
+  {
     "name": "Розпушувач тіста 18г Розумний Вибір",
     "unit": "",
     "category": "Бакалія",
@@ -3793,17 +3848,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/78165/catalog_list_78165.jpg",
     "url": "https://www.atbmarket.com/product/konservi-121g-de-luxe-foods-goods-selected-pecinka-triski-islandia"
-  },
-  {
-    "name": "Консерви 325г Своя лінія Курица у власному соку безкісткове",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 113.3,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/76703/catalog_list_76703.png",
-    "url": "https://www.atbmarket.com/product/konservi-325g-svoa-linia-kurica-u-vlasnomu-soku-bezkistkove"
   },
   {
     "name": "Консерви 240г Онисс Паштет Печінковий",
@@ -4664,6 +4708,17 @@
     "url": "https://www.atbmarket.com/product/hymys-200g-hungry-papa-klasicnij"
   },
   {
+    "name": "Соус 190 мл Торчин соєвий класичний",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 58.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/117777/catalog_list_117777.jpg",
+    "url": "https://www.atbmarket.com/product/sous-190-ml-torcin-soevij-klasicnij"
+  },
+  {
     "name": "Крупа 0,85 кг Своя Лінія пшенична Артек",
     "unit": "",
     "category": "Бакалія",
@@ -5181,6 +5236,17 @@
     "url": "https://www.atbmarket.com/product/gotovij-snidanok-350-g-nestle-lion-wildcrush-zlakovi-podusecki-z-sokoladom"
   },
   {
+    "name": "Гриби 0,53 кг Своя Лінія Опеньки мариновані",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 149.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/99761/catalog_list_99761.jpg",
+    "url": "https://www.atbmarket.com/product/gribi-053-kg-svoa-linia-openki-marinovani"
+  },
+  {
     "name": "Консерви 240 г Riga Gold Сардина атлантична у грибному соусі, з/б",
     "unit": "",
     "category": "Бакалія",
@@ -5399,6 +5465,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/93715/catalog_list_93715.jpg",
     "url": "https://www.atbmarket.com/product/praniki-300-g-kiivhlib-z-fruktozou-mup"
+  },
+  {
+    "name": "Гранола 300 г АХА з мультизерновими пластівцями з мінералами та лісовими ягодами (без цукру) м/уп",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 126.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/93587/catalog_list_93587.jpg",
+    "url": "https://www.atbmarket.com/product/granola-300-g-aha-z-multizernovimi-plastivcami-z-mineralami-ta-lisovimi-agodami-bez-cukru-mup"
   },
   {
     "name": "Соус 140 г Приправка (Теріякі з кунжутом та імбиром, гостро-солодкий)",
@@ -5762,6 +5839,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/75841/catalog_list_75841.png",
     "url": "https://www.atbmarket.com/product/olivki-280g-svoa-linia-z-krevetkami"
+  },
+  {
+    "name": "Олія 500 мл De Luxe Foods&Goods Selected оливкова Extra Virgin ск/пл Іспанія",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 312.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/75831/catalog_list_75831.png",
+    "url": "https://www.atbmarket.com/product/olia-05l-de-luxe-foodsgoods-selected-olivkova-extra-virgin"
   },
   {
     "name": "Соус 485 г Руна Український фірмовий ск/банка",
@@ -6389,6 +6477,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/35559/catalog_list_35559.jpg",
     "url": "https://www.atbmarket.com/product/sous-200g-cumak-francuzkij-z-girciceu"
+  },
+  {
+    "name": "Бульон (6 шт*10 г) Kucharek грибний м/уп",
+    "unit": "",
+    "category": "Бакалія",
+    "price": 24.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/35311/catalog_list_35311.jpg",
+    "url": "https://www.atbmarket.com/product/bulon-6-st10-g-kuharek-gribnij-mup"
   },
   {
     "name": "Приправа 200 г Kucharek універсальна овочева м/уп",
@@ -7337,28 +7436,6 @@
     "url": "https://www.atbmarket.com/product/gribi-280g-de-luxe-foodsgoods-selected-pecerici-marinovani-polsa"
   },
   {
-    "name": "Кетчуп 350г Чумак До шашлику д/пак",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 37.5,
-    "old_price": 53.9,
-    "discount_percent": 30,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/89021/catalog_list_89021.jpg",
-    "url": "https://www.atbmarket.com/product/ketcup-350g-cumak-do-sasliku-dpak"
-  },
-  {
-    "name": "Томатна паста 300 г Чумак 25% ск/б",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 63.9,
-    "old_price": 91.7,
-    "discount_percent": 30,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/57367/catalog_list_57367.png",
-    "url": "https://www.atbmarket.com/product/tomatna-pasta-300-g-cumak-25-skb"
-  },
-  {
     "name": "Асорті 580 мл Lorado з грибів китайських маринованих, стерилізованих ск/банка",
     "unit": "",
     "category": "Бакалія",
@@ -7368,17 +7445,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/4501/catalog_list_4501.jpg",
     "url": "https://www.atbmarket.com/product/asorti-580-ml-lorado-z-gribiv-kitajskih-marinovanih-sterilizovanih"
-  },
-  {
-    "name": "Суміш зелені 10 г Своя лінія цибуля зелена кріп петрушка сушена подрібнена м/уп",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 10.6,
-    "old_price": 13.7,
-    "discount_percent": 23,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/66847/catalog_list_66847.png",
-    "url": "https://www.atbmarket.com/product/sumis-zeleni-10-g-svoa-linia-cibula-zelena-krip-petruska-susena-podribnena-mup"
   },
   {
     "name": "Вермішель 60 г Розумний вибір швидкого приготування зі смаком гострої курки м/уп",
@@ -7414,17 +7480,6 @@
     "url": "https://www.atbmarket.com/product/konservi-185-g-svoa-linia-tunec-podribnenij-u-vlasnomu-soku-zb"
   },
   {
-    "name": "Соус 190 мл Торчин соєвий класичний",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 58.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117777/catalog_list_117777.jpg",
-    "url": "https://www.atbmarket.com/product/sous-190-ml-torcin-soevij-klasicnij"
-  },
-  {
     "name": "Консерви 100 г Своя Лінія паштет з печінкою та ікрою тріски з/б",
     "unit": "",
     "category": "Бакалія",
@@ -7458,28 +7513,6 @@
     "url": "https://www.atbmarket.com/product/gircica-230-g-torcin-dizonska-dpak"
   },
   {
-    "name": "Гранола 300 г АХА з мультизерновими пластівцями з мінералами та лісовими ягодами (без цукру) м/уп",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 126.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/93587/catalog_list_93587.jpg",
-    "url": "https://www.atbmarket.com/product/granola-300-g-aha-z-multizernovimi-plastivcami-z-mineralami-ta-lisovimi-agodami-bez-cukru-mup"
-  },
-  {
-    "name": "Олія 500 мл De Luxe Foods&Goods Selected оливкова Extra Virgin ск/пл Іспанія",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 312.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/75831/catalog_list_75831.png",
-    "url": "https://www.atbmarket.com/product/olia-05l-de-luxe-foodsgoods-selected-olivkova-extra-virgin"
-  },
-  {
     "name": "Kетчуп 380 г Торчин Чилі д/пaк",
     "unit": "",
     "category": "Бакалія",
@@ -7489,17 +7522,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/66381/catalog_list_66381.jpg",
     "url": "https://www.atbmarket.com/product/ketcup-380-g-torcin-cili-dpak"
-  },
-  {
-    "name": "Бульон (6 шт*10 г) Kucharek грибний м/уп",
-    "unit": "",
-    "category": "Бакалія",
-    "price": 24.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/35311/catalog_list_35311.jpg",
-    "url": "https://www.atbmarket.com/product/bulon-6-st10-g-kuharek-gribnij-mup"
   },
   {
     "name": "Борошно 1,8 кг Київмлин пшеничне",
@@ -7612,15 +7634,15 @@
     "url": "https://www.atbmarket.com/product/jogurt-290-g-laktonia-visivki-zlaki-15"
   },
   {
-    "name": "Сметана 300 г President 15% п/стакан",
+    "name": "Сметана 300 г President 10% п/стакан",
     "unit": "",
     "category": "Молочні продукти та яйця",
-    "price": 70.3,
+    "price": 61.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/74567/catalog_list_74567.jpg",
-    "url": "https://www.atbmarket.com/product/smetana-300-g-president-15-pstakan"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/72619/catalog_list_72619.jpg",
+    "url": "https://www.atbmarket.com/product/smetana-300-g-president-10-pstakan"
   },
   {
     "name": "Закваска 0,75 кг Лактонія Злаки з пребіотиком лактулози 1,5%",
@@ -7645,15 +7667,15 @@
     "url": "https://www.atbmarket.com/product/smetana-350-g-president-10-pet"
   },
   {
-    "name": "Сметана 300 г President 10% п/стакан",
+    "name": "Сметана 300 г President 15% п/стакан",
     "unit": "",
     "category": "Молочні продукти та яйця",
-    "price": 61.9,
+    "price": 70.3,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/72619/catalog_list_72619.jpg",
-    "url": "https://www.atbmarket.com/product/smetana-300-g-president-10-pstakan"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/74567/catalog_list_74567.jpg",
+    "url": "https://www.atbmarket.com/product/smetana-300-g-president-15-pstakan"
   },
   {
     "name": "Масло 180 г Ферма солодковершкове селянське 72,6% еколін",
@@ -7777,6 +7799,17 @@
     "url": "https://www.atbmarket.com/product/sumis-180-g-rozumnij-vibir-roslinno-molocna-nesolona-725-folga"
   },
   {
+    "name": "Сметана 300 г ПростоНаше 15% п/стакан",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 42.9,
+    "old_price": 62.7,
+    "discount_percent": 32,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/120813/catalog_list_120813.jpg",
+    "url": "https://www.atbmarket.com/product/smetana-300-g-prostonase-15-pstakan"
+  },
+  {
     "name": "Сир кисломолочний 350 г Білоцерківський 5% п/ет",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -7885,6 +7918,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/79577/catalog_list_79577.jpg",
     "url": "https://www.atbmarket.com/product/produkt-kislomolocnij-100-g-aktimel-lisovi-agodi-14-pbut"
+  },
+  {
+    "name": "Продукт кисломолочний 100 г Актимeль Полуниця 1,4% п/бут",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 19.5,
+    "old_price": 27.6,
+    "discount_percent": 29,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/79573/catalog_list_79573.jpg",
+    "url": "https://www.atbmarket.com/product/produkt-kislomolocnij-100-g-aktimel-polunica-14"
   },
   {
     "name": "Масло 180 г Молокія солодковершкове Экстра 82%",
@@ -8162,6 +8206,17 @@
     "url": "https://www.atbmarket.com/product/sir-kislomolocnij-180g-den-u-den-9-ekolin"
   },
   {
+    "name": "Сметана 300 г Молокія 15%",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 52.3,
+    "old_price": 64.7,
+    "discount_percent": 19,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/95691/catalog_list_95691.jpg",
+    "url": "https://www.atbmarket.com/product/smetana-300-g-molokia-15"
+  },
+  {
     "name": "Йогурт 1 кг Молокія білий 3% п/відро",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -8292,17 +8347,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/120811/catalog_list_120811.jpg",
     "url": "https://www.atbmarket.com/product/smetana-180-g-prostonase-20-pstakan"
-  },
-  {
-    "name": "Йогурт 170 г Злагода Малятко Персик від 9 місяців 2,8% д/пак",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 22.5,
-    "old_price": 27.4,
-    "discount_percent": 18,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/118617/catalog_list_118617.jpg",
-    "url": "https://www.atbmarket.com/product/jogurt-170-g-zlagoda-malatko-persik-vid-9-misaciv-28-dpak"
   },
   {
     "name": "Йогурт 170 г Злагода Малятко Полуниця від 9 місяців 2,8% д/пак",
@@ -8745,6 +8789,17 @@
     "url": "https://www.atbmarket.com/product/jogurt-300-g-galicina-bezlaktoznij-bez-cukru-22-pbut"
   },
   {
+    "name": "Вершки 0,5 кг Галичина ультрапастеризовані 15%",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 99.9,
+    "old_price": 114.4,
+    "discount_percent": 13,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/10161/catalog_list_10161.jpg",
+    "url": "https://www.atbmarket.com/product/verski-05-kg-galicina-ultrapasterizovani-15"
+  },
+  {
     "name": "Молоко 0,87 кг ПростоНаше Українське пастеризоване 2,5% п/бут",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -8963,6 +9018,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/93981/catalog_list_93981.jpg",
     "url": "https://www.atbmarket.com/product/moloko-09-kg-sodennij-zbir-pasterizovane-15-petg"
+  },
+  {
+    "name": "Яйце куряче 10 шт Ясенсвіт 1 категорії фас",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 67.5,
+    "old_price": 74.9,
+    "discount_percent": 10,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/31637/catalog_list_31637.jpg",
+    "url": "https://www.atbmarket.com/product/ajce-kurace-10-st-asensvit-1-kategorii-fas"
   },
   {
     "name": "Молоко 0,9 кг Молокія ультрапастеризоване 2,5% тетра-фіно",
@@ -9361,6 +9427,17 @@
     "url": "https://www.atbmarket.com/product/maslo-180-g-bilocerkivske-solodkoverskove-ekstra-820-ekolin"
   },
   {
+    "name": "Молочний коктейль 200 г Яготинське для дітей банан 2,5% тетра-брік",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 30.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/69613/catalog_list_69613.jpg",
+    "url": "https://www.atbmarket.com/product/molocnij-koktejl-200-g-agotinske-dla-ditej-banan-25-tetra-brik"
+  },
+  {
     "name": "Напій кисломолочний 320 г Ферма Айран по-турецьки 1,8% п/бут",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -9403,6 +9480,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/52519/catalog_list_52519.jpg",
     "url": "https://www.atbmarket.com/product/produkt-kislomolocnij-100-g-laktonia-imun-polunica-15-pbut"
+  },
+  {
+    "name": "Сир кисломолочний 90 г Яготинське для дітей 4,5% п/стакан",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 24.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/50013/catalog_list_50013.jpg",
+    "url": "https://www.atbmarket.com/product/sir-kislomolocnij-90-g-agotinske-dla-ditej-45"
   },
   {
     "name": "Йогурт 115 г Дольче двошаровий манго 3,2%",
@@ -9625,17 +9713,6 @@
     "url": "https://www.atbmarket.com/product/moloko-087-kg-prostonase-1-pbut"
   },
   {
-    "name": "Сирок глазурований 36 г PRO MILK протеїновий Полуниця 18% фольга",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 25.3,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/120667/catalog_list_120667.jpg",
-    "url": "https://www.atbmarket.com/product/sirok-glazurovanij-36-g-pro-milk-proteinovij-polunica-18-folga"
-  },
-  {
     "name": "Сир кисломолочний зернистий 180 г PRO MILK Pro Сніданок злаки 6,2 % п/стакан",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -9667,6 +9744,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/120651/catalog_list_120651.jpg",
     "url": "https://www.atbmarket.com/product/desept-sipkovij-180-g-dolce-visna-i-sokolad-34-pstakan"
+  },
+  {
+    "name": "Сметана 280 г Злагода 15% п/стакан",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 52.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/118625/catalog_list_118625.jpg",
+    "url": "https://www.atbmarket.com/product/smetana-280-g-zlagoda-15-pstakan"
   },
   {
     "name": "Сметана 300 г Селянська 20% п/стакан",
@@ -9823,6 +9911,17 @@
     "url": "https://www.atbmarket.com/product/masa-sirkova-solodka-140-g-den-u-den-z-kuragou-10-folga"
   },
   {
+    "name": "Продукт молоковмісний 140 г Розумний вибір сирний солодкий з ароматом ванілі 23%",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 31.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/112549/catalog_list_112549.jpg",
+    "url": "https://www.atbmarket.com/product/produkt-molokovmisnij-140-g-rozumnij-vibir-sirnij-solodkij-z-aromatom-vanili-23"
+  },
+  {
     "name": "Желе фруктове 120 г Злагода Полуниця з соком п/стакан",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -9856,6 +9955,17 @@
     "url": "https://www.atbmarket.com/product/desert-sirkovij-140-g15-g-marijka-vanil-zlakovi-kilca-banan-polunica-5-pstakan"
   },
   {
+    "name": "Ряжанка 450 г Яготинська з полуницею 2,9% п/бут",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 54.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/111781/catalog_list_111781.jpg",
+    "url": "https://www.atbmarket.com/product/razanka-450-g-agotinska-polunica-29-pbut"
+  },
+  {
     "name": "Йогурт 400 г День у День полуниця-банан 1% п/ет (Г)",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -9876,6 +9986,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/111617/catalog_list_111617.jpg",
     "url": "https://www.atbmarket.com/product/sir-kislomolocnij-300-g-den-u-den-nezirnij-pet-sajba"
+  },
+  {
+    "name": "Йoгуpт 0,9 кг День у День пoлуниця-малина 1% п/eт",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 60.3,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/111505/catalog_list_111505.jpg",
+    "url": "https://www.atbmarket.com/product/jogupt-09-kg-den-u-den-polunica-malina-1-pet"
   },
   {
     "name": "Йогурт 185 г Агуня Імуніті Малина-чорна смородина-шипшина 2,7% п/бут",
@@ -10074,6 +10195,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/102481/catalog_list_102481.jpg",
     "url": "https://www.atbmarket.com/product/jogurt-207-g-rostiska-malina-cornica-15-ppak"
+  },
+  {
+    "name": "Сирок 100г Чудо Персик 5%",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 30.2,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/102235/catalog_list_102235.jpg",
+    "url": "https://www.atbmarket.com/product/sirok-100g-cudo-persik-5"
   },
   {
     "name": "Сиpoк збитий 100 г Чудo Лiсoва ягoда 5% п/стакан",
@@ -10329,6 +10461,17 @@
     "url": "https://www.atbmarket.com/product/kefir-400g-molokia-25"
   },
   {
+    "name": "Молоко 450 г Щоденний збір пастеризоване 2,5% п/ет(Г)",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 23.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/93989/catalog_list_93989.jpg",
+    "url": "https://www.atbmarket.com/product/moloko-450-g-sodennij-zbir-pasterizovane-25-petg"
+  },
+  {
     "name": "Молоко 0,9 кг Щоденний збір пастеризоване 2,5% п/ет(Г)",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -10560,6 +10703,17 @@
     "url": "https://www.atbmarket.com/product/sirok-solodkij-90-g-agotinskij-z-rodzinkami-9-flou-pak"
   },
   {
+    "name": "Сиркова паста 90 г Яготинська для дітей Абрикос Банан безлактозна 3,9% п/стакан",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 27.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/69617/catalog_list_69617.jpg",
+    "url": "https://www.atbmarket.com/product/sirkova-pasta-90-g-agotinska-dla-ditej-abrikos-banan-bezlaktozna-39-pstakan"
+  },
+  {
     "name": "Молочний коктейль 200 г Яготинське для дітей полуниця 2,5% тетра-брік",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -10703,6 +10857,17 @@
     "url": "https://www.atbmarket.com/product/sirkova-pasta-90-g-agotinska-dla-ditej-banan-39-pstakan"
   },
   {
+    "name": "Йогурт 200 г Злагода Яблуко-Банан від 9 місяців 2,8% ск/бут",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 33.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/52813/catalog_list_52813.jpg",
+    "url": "https://www.atbmarket.com/product/jogurt-200-g-zlagoda-abluko-banan-vid-9-misaciv-28-skbut"
+  },
+  {
     "name": "Йогурт 200 г Злагода Малина-чорна смородина-шипшина від 9 місяців 2,8% ск/бут",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -10800,17 +10965,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/37363/catalog_list_37363.jpg",
     "url": "https://www.atbmarket.com/product/zele-fruktove-120-g-zlagoda-persik-z-sokom-pstakan"
-  },
-  {
-    "name": "Яйця перепелині Перепілка 20 шт пл/лоток",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 73.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/37309/catalog_list_37309.jpg",
-    "url": "https://www.atbmarket.com/product/ajca-perepelini-perepilka-20-st-pllotok"
   },
   {
     "name": "Молоко 0,84 кг Ферма 3,2%",
@@ -10956,6 +11110,17 @@
     "url": "https://www.atbmarket.com/product/napij-kislomolocnij-450g-agotinskij-ajran-2"
   },
   {
+    "name": "Напій кефірний 200г Злагода Кефір та Банан для дитячого харчування з 9 місяців 2,8%",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 33.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/4054/catalog_list_4054.jpg",
+    "url": "https://www.atbmarket.com/product/napij-kefirnij-200g-zlagoda-kefir-ta-banan-dla-ditacogo-harcuvanna-z-9-misaciv-28"
+  },
+  {
     "name": "Йогурт 300г Галичина Злаки 2,2%",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -10989,48 +11154,15 @@
     "url": "https://www.atbmarket.com/product/sirok-glazurovanij-36g-zlagoda-polunica-15"
   },
   {
-    "name": "Молоко 200г Злагода вітамінізоване для дитячого харчування від 9 місяців 3,2%",
+    "name": "Йогурт 170 г Злагода Малятко Персик від 9 місяців 2,8% д/пак",
     "unit": "",
     "category": "Молочні продукти та яйця",
-    "price": 30.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/1017/catalog_list_1017.jpg",
-    "url": "https://www.atbmarket.com/product/moloko-200g-zlagoda-vitaminizovane-dla-ditacogo-harcuvanna-vid-9-misaciv-32"
-  },
-  {
-    "name": "Сметана 300 г ПростоНаше 15% п/стакан",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 42.9,
-    "old_price": 62.7,
-    "discount_percent": 32,
+    "price": 22.5,
+    "old_price": 27.4,
+    "discount_percent": 18,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/120813/catalog_list_120813.jpg",
-    "url": "https://www.atbmarket.com/product/smetana-300-g-prostonase-15-pstakan"
-  },
-  {
-    "name": "Продукт кисломолочний 100 г Актимeль Полуниця 1,4% п/бут",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 19.5,
-    "old_price": 27.6,
-    "discount_percent": 29,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/79573/catalog_list_79573.jpg",
-    "url": "https://www.atbmarket.com/product/produkt-kislomolocnij-100-g-aktimel-polunica-14"
-  },
-  {
-    "name": "Сметана 300 г Молокія 15%",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 52.3,
-    "old_price": 64.7,
-    "discount_percent": 19,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/95691/catalog_list_95691.jpg",
-    "url": "https://www.atbmarket.com/product/smetana-300-g-molokia-15"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/118617/catalog_list_118617.jpg",
+    "url": "https://www.atbmarket.com/product/jogurt-170-g-zlagoda-malatko-persik-vid-9-misaciv-28-dpak"
   },
   {
     "name": "Сир зернистий 150г Premialle полуниця 7%",
@@ -11042,50 +11174,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/37225/catalog_list_37225.jpg",
     "url": "https://www.atbmarket.com/product/sir-zernistij-150g-premialle-polunica-7"
-  },
-  {
-    "name": "Вершки 0,5 кг Галичина ультрапастеризовані 15%",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 99.9,
-    "old_price": 114.4,
-    "discount_percent": 13,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/10161/catalog_list_10161.jpg",
-    "url": "https://www.atbmarket.com/product/verski-05-kg-galicina-ultrapasterizovani-15"
-  },
-  {
-    "name": "Яйце куряче 10 шт Ясенсвіт 1 категорії фас",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 67.5,
-    "old_price": 74.9,
-    "discount_percent": 10,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/31637/catalog_list_31637.jpg",
-    "url": "https://www.atbmarket.com/product/ajce-kurace-10-st-asensvit-1-kategorii-fas"
-  },
-  {
-    "name": "Молочний коктейль 200 г Яготинське для дітей банан 2,5% тетра-брік",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 30.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/69613/catalog_list_69613.jpg",
-    "url": "https://www.atbmarket.com/product/molocnij-koktejl-200-g-agotinske-dla-ditej-banan-25-tetra-brik"
-  },
-  {
-    "name": "Сир кисломолочний 90 г Яготинське для дітей 4,5% п/стакан",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 24.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/50013/catalog_list_50013.jpg",
-    "url": "https://www.atbmarket.com/product/sir-kislomolocnij-90-g-agotinske-dla-ditej-45"
   },
   {
     "name": "Йогурт 0,8 кг Галичина лісова ягода 2,2% п/бут",
@@ -11110,6 +11198,17 @@
     "url": "https://www.atbmarket.com/product/smetana-300-g-prostonase-20-pstakan"
   },
   {
+    "name": "Сирок глазурований 36 г PRO MILK протеїновий Полуниця 18% фольга",
+    "unit": "",
+    "category": "Молочні продукти та яйця",
+    "price": 25.3,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/120667/catalog_list_120667.jpg",
+    "url": "https://www.atbmarket.com/product/sirok-glazurovanij-36-g-pro-milk-proteinovij-polunica-18-folga"
+  },
+  {
     "name": "Сирок глазурований 36 г PRO MILK протеїновий зі смаком ванілі 18% фольга",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -11132,17 +11231,6 @@
     "url": "https://www.atbmarket.com/product/sir-kislomolocnij-zernistij-180-g-pro-milk-pro-snidanok-mango-marakuja-zlaki-62-pstakan"
   },
   {
-    "name": "Сметана 280 г Злагода 15% п/стакан",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 52.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/118625/catalog_list_118625.jpg",
-    "url": "https://www.atbmarket.com/product/smetana-280-g-zlagoda-15-pstakan"
-  },
-  {
     "name": "Десерт сирковий аерований 110 г Дольче абрикос 3,4% п/стакан",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -11163,28 +11251,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/112609/catalog_list_112609.jpg",
     "url": "https://www.atbmarket.com/product/sirok-90-g-rozumnij-vibir-solodkij-135-folga"
-  },
-  {
-    "name": "Продукт молоковмісний 140 г Розумний вибір сирний солодкий з ароматом ванілі 23%",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 31.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/112549/catalog_list_112549.jpg",
-    "url": "https://www.atbmarket.com/product/produkt-molokovmisnij-140-g-rozumnij-vibir-sirnij-solodkij-z-aromatom-vanili-23"
-  },
-  {
-    "name": "Ряжанка 450 г Яготинська з полуницею 2,9% п/бут",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 54.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/111781/catalog_list_111781.jpg",
-    "url": "https://www.atbmarket.com/product/razanka-450-g-agotinska-polunica-29-pbut"
   },
   {
     "name": "Сир кисломолочний 300 г Своя лінія 5% п/стакан (Б)",
@@ -11220,17 +11286,6 @@
     "url": "https://www.atbmarket.com/product/jogupt-09-kg-den-u-den-pepsik-mapakuja-1-pet"
   },
   {
-    "name": "Йoгуpт 0,9 кг День у День пoлуниця-малина 1% п/eт",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 60.3,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/111505/catalog_list_111505.jpg",
-    "url": "https://www.atbmarket.com/product/jogupt-09-kg-den-u-den-polunica-malina-1-pet"
-  },
-  {
     "name": "Йогурт 0,8 кг Галичина Персик-Абрикос 2,2% п/бут",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -11253,17 +11308,6 @@
     "url": "https://www.atbmarket.com/product/jogurt-08-kg-galicina-lohina-cornica-22-pbut"
   },
   {
-    "name": "Сирок 100г Чудо Персик 5%",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 30.2,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/102235/catalog_list_102235.jpg",
-    "url": "https://www.atbmarket.com/product/sirok-100g-cudo-persik-5"
-  },
-  {
     "name": "Сметана 200 г Щоденний збір 20% п/ет",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -11284,17 +11328,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/98259/catalog_list_98259.jpg",
     "url": "https://www.atbmarket.com/product/sirok-90-g-zlagoda-ditacij-polunica-ta-cukati-polunici-45-folga"
-  },
-  {
-    "name": "Молоко 450 г Щоденний збір пастеризоване 2,5% п/ет(Г)",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 23.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/93989/catalog_list_93989.jpg",
-    "url": "https://www.atbmarket.com/product/moloko-450-g-sodennij-zbir-pasterizovane-25-petg"
   },
   {
     "name": "Йогурт 0,75 кг Злагода малина-полуниця 1,2% п/бут",
@@ -11341,17 +11374,6 @@
     "url": "https://www.atbmarket.com/product/jogurt-240-g-galicina-sunica-mango-22-pstakan"
   },
   {
-    "name": "Сиркова паста 90 г Яготинська для дітей Абрикос Банан безлактозна 3,9% п/стакан",
-    "unit": "",
-    "category": "Молочні продукти та яйця",
-    "price": 27.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/69617/catalog_list_69617.jpg",
-    "url": "https://www.atbmarket.com/product/sirkova-pasta-90-g-agotinska-dla-ditej-abrikos-banan-bezlaktozna-39-pstakan"
-  },
-  {
     "name": "Бісквітне тістечко 27 г MINIONS з молочним кремом з банановою начинкою глазуроване м/уп",
     "unit": "",
     "category": "Молочні продукти та яйця",
@@ -11363,26 +11385,26 @@
     "url": "https://www.atbmarket.com/product/biskvitne-tistecko-27-g-minions-z-molocnim-kremom-z-bananovou-nacinkou-glazurovane-mup"
   },
   {
-    "name": "Йогурт 200 г Злагода Яблуко-Банан від 9 місяців 2,8% ск/бут",
+    "name": "Яйця перепелині Перепілка 20 шт пл/лоток",
     "unit": "",
     "category": "Молочні продукти та яйця",
-    "price": 33.4,
+    "price": 73.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/52813/catalog_list_52813.jpg",
-    "url": "https://www.atbmarket.com/product/jogurt-200-g-zlagoda-abluko-banan-vid-9-misaciv-28-skbut"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/37309/catalog_list_37309.jpg",
+    "url": "https://www.atbmarket.com/product/ajca-perepelini-perepilka-20-st-pllotok"
   },
   {
-    "name": "Напій кефірний 200г Злагода Кефір та Банан для дитячого харчування з 9 місяців 2,8%",
+    "name": "Молоко 200г Злагода вітамінізоване для дитячого харчування від 9 місяців 3,2%",
     "unit": "",
     "category": "Молочні продукти та яйця",
-    "price": 33.4,
+    "price": 30.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/4054/catalog_list_4054.jpg",
-    "url": "https://www.atbmarket.com/product/napij-kefirnij-200g-zlagoda-kefir-ta-banan-dla-ditacogo-harcuvanna-z-9-misaciv-28"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/1017/catalog_list_1017.jpg",
+    "url": "https://www.atbmarket.com/product/moloko-200g-zlagoda-vitaminizovane-dla-ditacogo-harcuvanna-vid-9-misaciv-32"
   },
   {
     "name": "Сік 0,5 л Sandora Томатний з сіллю тeтpa-пaк",
@@ -11392,7 +11414,7 @@
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/66275/catalog_list_66275.jpg",
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128005/catalog_list_128005.png",
     "url": "https://www.atbmarket.com/product/sik-05-l-sandora-tomatnij-tetpa-pak"
   },
   {
@@ -11403,7 +11425,7 @@
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/52521/catalog_list_52521.jpg",
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127951/catalog_list_127951.png",
     "url": "https://www.atbmarket.com/product/nektar-05-l-sandora-bananovo-ablucno-polunicnij-tetra-pak"
   },
   {
@@ -11414,7 +11436,7 @@
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/64017/catalog_list_64017.jpg",
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127947/catalog_list_127947.png",
     "url": "https://www.atbmarket.com/product/sik-095l-sandora-abluko"
   },
   {
@@ -11425,7 +11447,7 @@
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/93507/catalog_list_93507.jpg",
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127945/catalog_list_127945.png",
     "url": "https://www.atbmarket.com/product/sik-095l-sandora-tomat"
   },
   {
@@ -11436,7 +11458,7 @@
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/10466/catalog_list_10466.jpg",
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127941/catalog_list_127941.png",
     "url": "https://www.atbmarket.com/product/nektar-095l-sandora-multivitamin"
   },
   {
@@ -12078,6 +12100,17 @@
     "url": "https://www.atbmarket.com/product/holodnij-caj-15-l-svoa-linia-copnij-smak-pepsik-pet"
   },
   {
+    "name": "Нaпій 2 л  Pepsi Black бeзaлкoгoльний сильнoгaзoвaний",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 59.9,
+    "old_price": 79.9,
+    "discount_percent": 25,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127957/catalog_list_127957.png",
+    "url": "https://www.atbmarket.com/product/napij-2-l-pepsi-black-bezalkogolnij-silnogazovanij"
+  },
+  {
     "name": "Нaпій 2 л Pepsi бeзaлкoгoльний сильнoгaзoвaний",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -12085,7 +12118,7 @@
     "old_price": 79.9,
     "discount_percent": 25,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/90613/catalog_list_90613.jpg",
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127955/catalog_list_127955.png",
     "url": "https://www.atbmarket.com/product/napij-2-l-pepsi-bezalkogolnij-silnogazovanij"
   },
   {
@@ -12518,6 +12551,28 @@
     "url": "https://www.atbmarket.com/product/sik-1-l-galicia-ablucno-grusevij-pasterizovanij"
   },
   {
+    "name": "Нaпій 1 л  Pepsi Black бeзaлкoгoльний сильнoгaзoвaний",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 46.3,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127965/catalog_list_127965.png",
+    "url": "https://www.atbmarket.com/product/napij-1-l-pepsi-black-bezalkogolnij-silnogazovanij"
+  },
+  {
+    "name": "Нaпій 1 л Pepsi бeзaлкoгoльний сильнoгaзoвaний",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 46.3,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127963/catalog_list_127963.png",
+    "url": "https://www.atbmarket.com/product/napij-1-l-pepsi-bezalkogolnij-silnogazovanij"
+  },
+  {
     "name": "Напій 1 л Живчик зі смаком груші безалкогольний сильногазований",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -12694,28 +12749,6 @@
     "url": "https://www.atbmarket.com/product/napij-05l-non-stop-jungle-bezalkogolnij-energeticnij-silnogazovanij"
   },
   {
-    "name": "Нaпій 1 л  Pepsi Black бeзaлкoгoльний сильнoгaзoвaний",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 46.3,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/90621/catalog_list_90621.jpg",
-    "url": "https://www.atbmarket.com/product/napij-1-l-pepsi-black-bezalkogolnij-silnogazovanij"
-  },
-  {
-    "name": "Нaпій 1 л Pepsi бeзaлкoгoльний сильнoгaзoвaний",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 46.3,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/90619/catalog_list_90619.jpg",
-    "url": "https://www.atbmarket.com/product/napij-1-l-pepsi-bezalkogolnij-silnogazovanij"
-  },
-  {
     "name": "Напій 2л Розумний вибір Лимонад сильногазований",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -12813,6 +12846,237 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/1660/catalog_list_1660.jpg",
     "url": "https://www.atbmarket.com/product/voda-2l-rozumnij-vibir-pitna-obroblena-silnogazovana"
+  },
+  {
+    "name": "Соковий напій 0,5 л Сaдoчoк Мультифpукт тeтpa-пaк",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 46.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128007/catalog_list_128007.png",
+    "url": "https://www.atbmarket.com/product/sokovij-napij-05-l-sadocok-multifpukt-tetpa-pak"
+  },
+  {
+    "name": "Нектар 0,95л Sandora Банановий",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 101.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128003/catalog_list_128003.png",
+    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-bananovij"
+  },
+  {
+    "name": "Сік 0,95л Садочок Томат з сіллю",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 74.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128001/catalog_list_128001.png",
+    "url": "https://www.atbmarket.com/product/sik-095l-sadocok-tomat-z-sillu"
+  },
+  {
+    "name": "Напій 330 мл Pepsi Полуниця та вершки нуль цукру ж/б",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 35.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127999/catalog_list_127999.png",
+    "url": "https://www.atbmarket.com/product/napij-330-ml-pepsi-polunica-ta-verski-nul-cukru-zb"
+  },
+  {
+    "name": "Напій 330 мл Pepsi Крем-сода нуль цукру ж/б",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 35.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127997/catalog_list_127997.png",
+    "url": "https://www.atbmarket.com/product/napij-330-ml-pepsi-krem-soda-nul-cukru-zb"
+  },
+  {
+    "name": "Сік 0,95 л Садочок Персиково-яблучний тетра-пак",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 74.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127979/catalog_list_127979.png",
+    "url": "https://www.atbmarket.com/product/sik-095-l-sadocok-persikovo-ablucnij-tetra-pak"
+  },
+  {
+    "name": "Сік 0,5 л Сaдoчoк Мультивітамін з м'якоттю тeтpa-пaк",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 46.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127977/catalog_list_127977.png",
+    "url": "https://www.atbmarket.com/product/nektap-05-l-sadocok-multivitamin-tetpa-pak"
+  },
+  {
+    "name": "Нaпій 0,5 л Pepsi бeзaлкoгoльний сильнoгaзoвaний",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 36.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127961/catalog_list_127961.png",
+    "url": "https://www.atbmarket.com/product/napij-05-l-pepsi-bezalkogolnij-silnogazovanij"
+  },
+  {
+    "name": "Нaпій 0,5 л  Pepsi Black бeзaлкoгoльний сильнoгaзoвaний",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 36.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127959/catalog_list_127959.png",
+    "url": "https://www.atbmarket.com/product/napij-05-l-pepsi-black-bezalkogolnij-silnogazovanij"
+  },
+  {
+    "name": "Напій соковий 0,95л Sandora Сицилійський червоний апельсин",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 107.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127943/catalog_list_127943.png",
+    "url": "https://www.atbmarket.com/product/napij-sokovij-095l-sandora-sicilijskij-cervonij-apelsin"
+  },
+  {
+    "name": "Нектар 0,95л Sandora Лимон",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 101.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127939/catalog_list_127939.png",
+    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-limon"
+  },
+  {
+    "name": "Нектар 0,95л Sandora Гранат",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 97.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127937/catalog_list_127937.png",
+    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-granat"
+  },
+  {
+    "name": "Нектар 0,95л Sandora Вишня",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 101.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127935/catalog_list_127935.png",
+    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-visna"
+  },
+  {
+    "name": "Сік 0,95л Sandora Апельсин",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 150.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127933/catalog_list_127933.png",
+    "url": "https://www.atbmarket.com/product/sik-095l-sandora-apelsin"
+  },
+  {
+    "name": "Нектар 0,95л Sandora Ананас",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 115.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127931/catalog_list_127931.png",
+    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-ananas"
+  },
+  {
+    "name": "Нектар 0,95 л Садочок Яблучно-вишневий",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 65.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127929/catalog_list_127929.png",
+    "url": "https://www.atbmarket.com/product/nektar-095-l-sadocok-ablucno-visnevij"
+  },
+  {
+    "name": "Нектар 0,5л Садочок Яблуко-Виноград",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 46.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127927/catalog_list_127927.png",
+    "url": "https://www.atbmarket.com/product/nektar-05l-sadocok-abluko-vinograd"
+  },
+  {
+    "name": "Напій 330 мл Pepsi безалкогольний сильногазований",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 32.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127925/catalog_list_127925.png",
+    "url": "https://www.atbmarket.com/product/napij-330-ml-pepsi-bezalkogolnij-silnogazovanij"
+  },
+  {
+    "name": "Нектар 0,95 л Садочок Яблучно-гранатовий тетра-пак",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 65.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127923/catalog_list_127923.png",
+    "url": "https://www.atbmarket.com/product/nektar-095-l-sadocok-ablucno-granatovij-tetra-pak"
+  },
+  {
+    "name": "Нектар 0,95л Садочок Яблуко-Виноград",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 64.2,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127919/catalog_list_127919.png",
+    "url": "https://www.atbmarket.com/product/nektar-095l-sadocok-abluko-vinograd"
+  },
+  {
+    "name": "Нектар 200 мл Садочок Яблуко-Виноград",
+    "unit": "",
+    "category": "Напої безалкогольні",
+    "price": 18.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127917/catalog_list_127917.png",
+    "url": "https://www.atbmarket.com/product/nektar-200-ml-sadocok-abluko-vinograd"
   },
   {
     "name": "Напій 1 л Живчик з соком яблука негазований ПЕТ",
@@ -12980,17 +13244,6 @@
     "url": "https://www.atbmarket.com/product/napij-330-ml-mojo-mata-lajm-bezalkogolnij-silnogazovanij-zb"
   },
   {
-    "name": "Соковий напій 0,5 л Сaдoчoк Мультифpукт тeтpa-пaк",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 46.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117497/catalog_list_117497.jpg",
-    "url": "https://www.atbmarket.com/product/sokovij-napij-05-l-sadocok-multifpukt-tetpa-pak"
-  },
-  {
     "name": "Напій соковмісний 1,5 л Розумнирй вибір смак Ананасу ПЕТ",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -13033,28 +13286,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/117489/catalog_list_117489.jpg",
     "url": "https://www.atbmarket.com/product/napij-sokovij-15-l-rozumnij-vibir-apelsin-pet"
-  },
-  {
-    "name": "Сік 0,5 л Сaдoчoк Мультивітамін з м'якоттю тeтpa-пaк",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 46.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117485/catalog_list_117485.jpg",
-    "url": "https://www.atbmarket.com/product/nektap-05-l-sadocok-multivitamin-tetpa-pak"
-  },
-  {
-    "name": "Нектар 0,5л Садочок Яблуко-Виноград",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 46.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117479/catalog_list_117479.jpg",
-    "url": "https://www.atbmarket.com/product/nektar-05l-sadocok-abluko-vinograd"
   },
   {
     "name": "Напій 0,75 л Ustronianka ізотонічний зі смаком лимона з додаванням вітамінів ПЕТ Польща",
@@ -13167,28 +13398,6 @@
     "url": "https://www.atbmarket.com/product/napij-sokovij-15-l-rozumnij-vibir-multifrukt-pet"
   },
   {
-    "name": "Напій 330 мл Pepsi Полуниця та вершки нуль цукру ж/б",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 35.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/115521/catalog_list_115521.png",
-    "url": "https://www.atbmarket.com/product/napij-330-ml-pepsi-polunica-ta-verski-nul-cukru-zb"
-  },
-  {
-    "name": "Напій 330 мл Pepsi Крем-сода нуль цукру ж/б",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 35.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/115519/catalog_list_115519.jpg",
-    "url": "https://www.atbmarket.com/product/napij-330-ml-pepsi-krem-soda-nul-cukru-zb"
-  },
-  {
     "name": "Напій 2 л Розумний вибір зі смаком Лимону сильногазований ПЕТ",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -13222,17 +13431,6 @@
     "url": "https://www.atbmarket.com/product/napij-1-l-svoa-linia-zi-smakom-limona-ta-apelsina-pet"
   },
   {
-    "name": "Нектар 0,95 л Садочок Яблучно-гранатовий тетра-пак",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 65.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113911/catalog_list_113911.png",
-    "url": "https://www.atbmarket.com/product/nektar-095-l-sadocok-ablucno-granatovij-tetra-pak"
-  },
-  {
     "name": "Соковий напій 0,95 л Сaдoчoк Мультифpукт тeтpa-пaк",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -13242,61 +13440,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/113907/catalog_list_113907.png",
     "url": "https://www.atbmarket.com/product/sokovij-napij-095-l-sadocok-multifpukt-tetpa-pak"
-  },
-  {
-    "name": "Сік 0,95 л Садочок Персиково-яблучний тетра-пак",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 74.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113901/catalog_list_113901.png",
-    "url": "https://www.atbmarket.com/product/sik-095-l-sadocok-persikovo-ablucnij-tetra-pak"
-  },
-  {
-    "name": "Нектар 0,95 л Садочок Яблучно-вишневий",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 65.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113895/catalog_list_113895.png",
-    "url": "https://www.atbmarket.com/product/nektar-095-l-sadocok-ablucno-visnevij"
-  },
-  {
-    "name": "Сік 0,95л Садочок Томат з сіллю",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 74.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113891/catalog_list_113891.png",
-    "url": "https://www.atbmarket.com/product/sik-095l-sadocok-tomat-z-sillu"
-  },
-  {
-    "name": "Нектар 0,95л Садочок Яблуко-Виноград",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 64.2,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113889/catalog_list_113889.png",
-    "url": "https://www.atbmarket.com/product/nektar-095l-sadocok-abluko-vinograd"
-  },
-  {
-    "name": "Нектар 200 мл Садочок Яблуко-Виноград",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 18.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113887/catalog_list_113887.png",
-    "url": "https://www.atbmarket.com/product/nektar-200-ml-sadocok-abluko-vinograd"
   },
   {
     "name": "Вода 2 л Карпатська джерельна слабогазована",
@@ -13508,15 +13651,15 @@
     "url": "https://www.atbmarket.com/product/napij-2l-sokovinka-apelsin-bezalkogolnij-sokovmisnij-silnogazovanij"
   },
   {
-    "name": "Нaпій 0,5 л Pepsi бeзaлкoгoльний сильнoгaзoвaний",
+    "name": "Напій бродіння 0,5кг Vit-Fit Kombucha Чайний Гриб Полуниця-лайм п/бут",
     "unit": "",
     "category": "Напої безалкогольні",
-    "price": 36.5,
+    "price": 70.9,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/90617/catalog_list_90617.jpg",
-    "url": "https://www.atbmarket.com/product/napij-05-l-pepsi-bezalkogolnij-silnogazovanij"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/88575/catalog_list_88575.jpg",
+    "url": "https://www.atbmarket.com/product/napij-brodinna-05kg-vit-fit-kombucha-cajnij-grib-polunica-lajm-pbut"
   },
   {
     "name": "Напій 1 л Своя Лінія Re Charge Cactus енергетичний безалкогольний ПЕТ",
@@ -13561,17 +13704,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/83225/catalog_list_83225.jpg",
     "url": "https://www.atbmarket.com/product/voda-330-ml-borzomi-mineralna-prirodna-likuvalno-stolova"
-  },
-  {
-    "name": "Напій 330 мл Pepsi безалкогольний сильногазований",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 32.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/83211/catalog_list_83211.jpg",
-    "url": "https://www.atbmarket.com/product/napij-330-ml-pepsi-bezalkogolnij-silnogazovanij"
   },
   {
     "name": "Вода 0,75л Боржомі мінеральна сильногазована",
@@ -13838,17 +13970,6 @@
     "url": "https://www.atbmarket.com/product/sik-1l-hortex-apelsinovij-vidnovlenij-pasterizovanij-polsa"
   },
   {
-    "name": "Нектар 0,95л Sandora Банановий",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 101.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/19465/catalog_list_19465.jpg",
-    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-bananovij"
-  },
-  {
     "name": "Нeктap 0,95 л Sandora Бананово-яблучно-полуничний",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -13882,28 +14003,6 @@
     "url": "https://www.atbmarket.com/product/sik-05-l-biola-abluko"
   },
   {
-    "name": "Сік 0,95л Sandora Апельсин",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 150.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/10464/catalog_list_10464.jpg",
-    "url": "https://www.atbmarket.com/product/sik-095l-sandora-apelsin"
-  },
-  {
-    "name": "Нектар 0,95л Sandora Ананас",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 115.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/10463/catalog_list_10463.jpg",
-    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-ananas"
-  },
-  {
     "name": "Вода 0,5л Aquarte Focus Женьшень-яблуко не газована",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -13913,50 +14012,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/5258/catalog_list_5258.jpg",
     "url": "https://www.atbmarket.com/product/voda-05l-aquarte-focus-zensen-abluko-ne-gazovana"
-  },
-  {
-    "name": "Напій соковий 0,95л Sandora Сицилійський червоний апельсин",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 107.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/2567/catalog_list_2567.jpg",
-    "url": "https://www.atbmarket.com/product/napij-sokovij-095l-sandora-sicilijskij-cervonij-apelsin"
-  },
-  {
-    "name": "Нектар 0,95л Sandora Лимон",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 101.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/2566/catalog_list_2566.jpg",
-    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-limon"
-  },
-  {
-    "name": "Нектар 0,95л Sandora Гранат",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 97.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/2565/catalog_list_2565.jpg",
-    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-granat"
-  },
-  {
-    "name": "Нектар 0,95л Sandora Вишня",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 101.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/2564/catalog_list_2564.jpg",
-    "url": "https://www.atbmarket.com/product/nektar-095l-sandora-visna"
   },
   {
     "name": "Холодний чай 0,5л Своя Лінія чорний смак лимон",
@@ -14014,28 +14069,6 @@
     "url": "https://www.atbmarket.com/product/nektar-193l-nas-sik-vinograd-abluko-ta-abluko-vinograd"
   },
   {
-    "name": "Нaпій 2 л  Pepsi Black бeзaлкoгoльний сильнoгaзoвaний",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 59.9,
-    "old_price": 79.9,
-    "discount_percent": 25,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/90615/catalog_list_90615.jpg",
-    "url": "https://www.atbmarket.com/product/napij-2-l-pepsi-black-bezalkogolnij-silnogazovanij"
-  },
-  {
-    "name": "Напій 0,5 л Buvette Healthy Tea зі смаком манго та обліпихи ПЕТ",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 29.9,
-    "old_price": 37.9,
-    "discount_percent": 21,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117007/catalog_list_117007.jpg",
-    "url": "https://www.atbmarket.com/product/napij-05-l-buvette-healthy-tea-zi-smakom-mango-ta-oblipihi-pet"
-  },
-  {
     "name": "Нaпій 1,75л Coca-Cola бeзaлкoгoльний сильнoгaзoвaний ПЕТ",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -14080,17 +14113,6 @@
     "url": "https://www.atbmarket.com/product/napij-2-l-bon-buasson-lemon-fresh-silnogazovanij-pet"
   },
   {
-    "name": "Напій Sprite 1 л",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 47.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/120691/catalog_list_120691.png",
-    "url": "https://www.atbmarket.com/product/napij-1-l-sprite"
-  },
-  {
     "name": "Напій 1 л Schweppes Indian Tonic безалкогольний сильногазований",
     "unit": "",
     "category": "Напої безалкогольні",
@@ -14100,39 +14122,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/110275/catalog_list_110275.jpg",
     "url": "https://www.atbmarket.com/product/napij-1-l-schweppes-indian-tonic-bezalkogolnij-silnogazovanij"
-  },
-  {
-    "name": "Напій бродіння 0,5кг Vit-Fit Kombucha Чайний Гриб Полуниця-лайм п/бут",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 70.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/88575/catalog_list_88575.jpg",
-    "url": "https://www.atbmarket.com/product/napij-brodinna-05kg-vit-fit-kombucha-cajnij-grib-polunica-lajm-pbut"
-  },
-  {
-    "name": "Нaпій 0,5 л  Pepsi Black бeзaлкoгoльний сильнoгaзoвaний",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 36.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/23359/catalog_list_23359.jpg",
-    "url": "https://www.atbmarket.com/product/napij-05-l-pepsi-black-bezalkogolnij-silnogazovanij"
-  },
-  {
-    "name": "Вода 1,5л Своя лінія Поляна Квасова мінеральна лікувально-столова сильногазована",
-    "unit": "",
-    "category": "Напої безалкогольні",
-    "price": 31.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/1726/catalog_list_1726.jpg",
-    "url": "https://www.atbmarket.com/product/voda-15l-svoa-linia-polana-kvasova-mineralna-likuvalno-stolova-silnogazovana"
   },
   {
     "name": "Асорті (шлунок, гомілка, нижня частина спинки) куряче Наша Ряба охолоджене упаковка",
@@ -14212,26 +14201,15 @@
     "url": "https://www.atbmarket.com/product/kovbaski-06-kg-dla-grila-ce-maso-munhenski-svinaci-oholodzeni-gazupak"
   },
   {
-    "name": "Шашлик #ЦЕМ'ЯСО Кавказький в маринаді охолоджений вак/упак",
-    "unit": "за кг",
-    "category": "М'ясо",
-    "price": 217.89,
-    "old_price": 274.59,
-    "discount_percent": 21,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/115833/catalog_list_115833.jpg",
-    "url": "https://www.atbmarket.com/product/saslik-lembergmit-kavkazkij-v-marinadi-oholodzenij-vakupak"
-  },
-  {
-    "name": "Ковбаски 0,5 кг курячі #ЦЕМ'ЯСО Традиційні охолоджені газ/упак",
+    "name": "Ковбаски 0,5 кг для гриля #ЦЕМ'ЯСО Шашличні свинячі охолоджені газ/упак",
     "unit": "",
     "category": "М'ясо",
-    "price": 123.5,
-    "old_price": 136.9,
-    "discount_percent": 10,
+    "price": 115.8,
+    "old_price": null,
+    "discount_percent": null,
     "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/119871/catalog_list_119871.jpg",
-    "url": "https://www.atbmarket.com/product/kovbaski-05-kg-kuraci-cemaso-tradicijni-oholodzeni-gazupak"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/82301/catalog_list_82301.jpg",
+    "url": "https://www.atbmarket.com/product/kovbaski-05-kg-dla-grila-ce-maso-saslicni-svinaci-oholodzeni-gazupak"
   },
   {
     "name": "Ковбаски 0,5 кг для гриля #ЦЕМ'ЯСО Часникові свинячі охолоджені газ/упак",
@@ -14245,15 +14223,26 @@
     "url": "https://www.atbmarket.com/product/kovbaski-05-kg-dla-grila-ce-maso-casnikovi-svinaci-oholodzeni-gazupak"
   },
   {
-    "name": "Ковбаски 0,5 кг для гриля #ЦЕМ'ЯСО Шашличні свинячі охолоджені газ/упак",
+    "name": "Шашлик #ЦЕМ'ЯСО Кавказький в маринаді охолоджений вак/упак",
+    "unit": "за кг",
+    "category": "М'ясо",
+    "price": 217.89,
+    "old_price": 274.59,
+    "discount_percent": 21,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/115833/catalog_list_115833.jpg",
+    "url": "https://www.atbmarket.com/product/saslik-lembergmit-kavkazkij-v-marinadi-oholodzenij-vakupak"
+  },
+  {
+    "name": "Ковбаски 0,5 кг курячі #ЦЕМ'ЯСО Традиційні охолоджені газ/упак",
     "unit": "",
     "category": "М'ясо",
-    "price": 115.8,
-    "old_price": null,
-    "discount_percent": null,
+    "price": 123.5,
+    "old_price": 136.9,
+    "discount_percent": 10,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/82301/catalog_list_82301.jpg",
-    "url": "https://www.atbmarket.com/product/kovbaski-05-kg-dla-grila-ce-maso-saslicni-svinaci-oholodzeni-gazupak"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/119871/catalog_list_119871.jpg",
+    "url": "https://www.atbmarket.com/product/kovbaski-05-kg-kuraci-cemaso-tradicijni-oholodzeni-gazupak"
   },
   {
     "name": "Стегна курячі Своя лінія Вогняна Сальса в маринаді охолоджені вакуумна упаковка",
@@ -14287,6 +14276,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/119883/catalog_list_119883.jpg",
     "url": "https://www.atbmarket.com/product/kovbaski-06-kg-dla-gpila-globino-mortadelki-z-sirom-oholodzeni"
+  },
+  {
+    "name": "Філе курчат-бройлерів Чебатурочка охолоджене",
+    "unit": "за кг",
+    "category": "М'ясо",
+    "price": 207.89,
+    "old_price": 264.89,
+    "discount_percent": 22,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/117789/catalog_list_117789.jpg",
+    "url": "https://www.atbmarket.com/product/file-kurcat-brojleriv-cebaturocka-oholodzene"
   },
   {
     "name": "Фарш 0,5 кг Своя Лінія Домашній охолоджений",
@@ -14333,28 +14333,6 @@
     "url": "https://www.atbmarket.com/product/tuska-kurcat-brojleriv-nasa-raba-oholodzena"
   },
   {
-    "name": "Грудна частина тушки куряча Наша Ряба охолоджена упаковка",
-    "unit": "за кг",
-    "category": "М'ясо",
-    "price": 175.79,
-    "old_price": 194.99,
-    "discount_percent": 10,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/98949/catalog_list_98949.jpg",
-    "url": "https://www.atbmarket.com/product/gpydka-kypcat-bpojlepiv-nasa-raba-oholodzena-gazupak"
-  },
-  {
-    "name": "Лопаткова частина Глобино свиняча охолоджена",
-    "unit": "за кг",
-    "category": "М'ясо",
-    "price": 226.89,
-    "old_price": 243.99,
-    "discount_percent": 7,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/16734/catalog_list_16734.jpg",
-    "url": "https://www.atbmarket.com/product/lopatkova-castina-globino-svinaca-oholodzena"
-  },
-  {
     "name": "Фарш 0,5 кг Глобино Асорті охолоджений",
     "unit": "",
     "category": "М'ясо",
@@ -14364,28 +14342,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/100539/catalog_list_100539.png",
     "url": "https://www.atbmarket.com/product/fars-05-kg-globino-asorti-oholodzenij"
-  },
-  {
-    "name": "Філе стегна куряче Супер Філео охолоджене упаковка",
-    "unit": "за кг",
-    "category": "М'ясо",
-    "price": 296.65,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/98935/catalog_list_98935.jpg",
-    "url": "https://www.atbmarket.com/product/file-stegna-kurcat-brojleriv-nasa-raba-oholodzene"
-  },
-  {
-    "name": "М'ясо гомілки куряче Наша Ряба охолоджене упаковка",
-    "unit": "за кг",
-    "category": "М'ясо",
-    "price": 206.65,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/98931/catalog_list_98931.jpg",
-    "url": "https://www.atbmarket.com/product/maso-gomilki-kypcat-bpojlepiv-nasa-raba-oholodzene-gazupak"
   },
   {
     "name": "Стегно куряче Наша Ряба охолоджене упаковка",
@@ -14421,17 +14377,6 @@
     "url": "https://www.atbmarket.com/product/civapcici-v-bekoni-415-g-cemaso-oholodzeni-gazypak"
   },
   {
-    "name": "Сет ковбасок 640 г Глобино ЖАР&KO Тріо гриль газ/упак",
-    "unit": "",
-    "category": "М'ясо",
-    "price": 213.8,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/119889/catalog_list_119889.jpg",
-    "url": "https://www.atbmarket.com/product/set-kovbasok-640-g-globino-zarko-trio-gril-gazupak"
-  },
-  {
     "name": "Стейк Глобино зі свинячого ошийка в гострому маринаді охолоджений",
     "unit": "за кг",
     "category": "М'ясо",
@@ -14465,17 +14410,6 @@
     "url": "https://www.atbmarket.com/product/gomilka-kurcat-brojleriv-cebaturocka-oholodzena"
   },
   {
-    "name": "Люля-кебаб 0,5 кг Глобино охолоджений",
-    "unit": "",
-    "category": "М'ясо",
-    "price": 145.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/100537/catalog_list_100537.png",
-    "url": "https://www.atbmarket.com/product/lula-kebab-05-kg-globino-oholodzenij"
-  },
-  {
     "name": "Фарш 0,5 кг Глобино яловичий м'ясний посічений охолоджений газ/упак",
     "unit": "",
     "category": "М'ясо",
@@ -14498,15 +14432,26 @@
     "url": "https://www.atbmarket.com/product/fars-05-kg-globino-svinacij-oholodzenij-gazupak"
   },
   {
-    "name": "Четвертина задня курчат-бройлерів Чебатурочка охолоджена газ/упак",
+    "name": "Грудна частина тушки куряча Наша Ряба охолоджена упаковка",
     "unit": "за кг",
     "category": "М'ясо",
-    "price": 115.35,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/11974/catalog_list_11974.jpg",
-    "url": "https://www.atbmarket.com/product/cetvertina-zadna-kurcat-brojleriv-cebaturocka-oholodzena-gazupak"
+    "price": 175.79,
+    "old_price": 194.99,
+    "discount_percent": 10,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/98949/catalog_list_98949.jpg",
+    "url": "https://www.atbmarket.com/product/gpydka-kypcat-bpojlepiv-nasa-raba-oholodzena-gazupak"
+  },
+  {
+    "name": "Лопаткова частина Глобино свиняча охолоджена",
+    "unit": "за кг",
+    "category": "М'ясо",
+    "price": 226.89,
+    "old_price": 243.99,
+    "discount_percent": 7,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/16734/catalog_list_16734.jpg",
+    "url": "https://www.atbmarket.com/product/lopatkova-castina-globino-svinaca-oholodzena"
   },
   {
     "name": "Філе мале Міньйон куряче Наша Ряба охолоджене упаковка",
@@ -14520,6 +14465,50 @@
     "url": "https://www.atbmarket.com/product/file-kypcat-bpojlepiv-nasa-raba-minjon-oholodzene-lotok"
   },
   {
+    "name": "Філе стегна куряче Супер Філео охолоджене упаковка",
+    "unit": "за кг",
+    "category": "М'ясо",
+    "price": 296.65,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/98935/catalog_list_98935.jpg",
+    "url": "https://www.atbmarket.com/product/file-stegna-kurcat-brojleriv-nasa-raba-oholodzene"
+  },
+  {
+    "name": "М'ясо гомілки куряче Наша Ряба охолоджене упаковка",
+    "unit": "за кг",
+    "category": "М'ясо",
+    "price": 206.65,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/98931/catalog_list_98931.jpg",
+    "url": "https://www.atbmarket.com/product/maso-gomilki-kypcat-bpojlepiv-nasa-raba-oholodzene-gazupak"
+  },
+  {
+    "name": "Сет ковбасок 640 г Глобино ЖАР&KO Тріо гриль газ/упак",
+    "unit": "",
+    "category": "М'ясо",
+    "price": 213.8,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/119889/catalog_list_119889.jpg",
+    "url": "https://www.atbmarket.com/product/set-kovbasok-640-g-globino-zarko-trio-gril-gazupak"
+  },
+  {
+    "name": "Люля-кебаб 0,5 кг Глобино охолоджений",
+    "unit": "",
+    "category": "М'ясо",
+    "price": 145.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/100537/catalog_list_100537.png",
+    "url": "https://www.atbmarket.com/product/lula-kebab-05-kg-globino-oholodzenij"
+  },
+  {
     "name": "Окіст Глобино для смаження свинячий охолоджений",
     "unit": "за кг",
     "category": "М'ясо",
@@ -14529,6 +14518,17 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/16733/catalog_list_16733.jpg",
     "url": "https://www.atbmarket.com/product/okist-globino-dla-smazenna-svinacij-oholodzenij"
+  },
+  {
+    "name": "Четвертина задня курчат-бройлерів Чебатурочка охолоджена газ/упак",
+    "unit": "за кг",
+    "category": "М'ясо",
+    "price": 115.35,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/11974/catalog_list_11974.jpg",
+    "url": "https://www.atbmarket.com/product/cetvertina-zadna-kurcat-brojleriv-cebaturocka-oholodzena-gazupak"
   },
   {
     "name": "Суповий набір Глобино свинячий охолодженій",
@@ -14685,17 +14685,6 @@
     "url": "https://www.atbmarket.com/product/sir-verskovij-150g-hochland-almette-z-tomatami-60-pstakan-polsa"
   },
   {
-    "name": "Сир вершковий 150 г Hochland Almette з огірком та зеленню 60,0 % Польща, п/стакан",
-    "unit": "",
-    "category": "Сири",
-    "price": 55.9,
-    "old_price": 90.5,
-    "discount_percent": 38,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/121645/catalog_list_121645.jpg",
-    "url": "https://www.atbmarket.com/product/sir-verskovij-150-g-hochland-almette-z-ogirkom-ta-zelennu-600-pstakan"
-  },
-  {
     "name": "Сир вершковий 150г Hochland Almette без лактози 65% п/стакан Польща",
     "unit": "",
     "category": "Сири",
@@ -14839,6 +14828,17 @@
     "url": "https://www.atbmarket.com/product/sir-makij-180-g-svoa-linia-cedderizovanij-mocarela-45-flou-pak"
   },
   {
+    "name": "Сир твердий 180 г Dziugas 40%, Литва",
+    "unit": "",
+    "category": "Сири",
+    "price": 147.9,
+    "old_price": 212.9,
+    "discount_percent": 31,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/9458/catalog_list_9458.jpg",
+    "url": "https://www.atbmarket.com/product/sir-tverdij-180-g-dziugas-40-litva"
+  },
+  {
     "name": "Сир твердий 160 г Свoя лінія Вершковий 50% флoу-пак",
     "unit": "",
     "category": "Сири",
@@ -14881,6 +14881,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/111473/catalog_list_111473.jpg",
     "url": "https://www.atbmarket.com/product/sir-tverdij-160-g-svoa-linia-gauda-45-flou-pak"
+  },
+  {
+    "name": "Сир напівтвердий 135 г Mlekpol Гауда 45% тертий газ/yпак Польща",
+    "unit": "",
+    "category": "Сири",
+    "price": 59.9,
+    "old_price": 85.9,
+    "discount_percent": 30,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/107549/catalog_list_107549.jpg",
+    "url": "https://www.atbmarket.com/product/sir-napivtverdij-135-g-mlekpol-gauda-45-tertij-gazypak-polsa"
   },
   {
     "name": "Сир м'який 100г Lazur Голубий з пліснявою 50%",
@@ -15345,6 +15356,17 @@
     "url": "https://www.atbmarket.com/product/sir-napivtverdij-150g-serenada-radamer-plastinkami-45"
   },
   {
+    "name": "Крем-сир 180г President Classic 70% п/ванночка",
+    "unit": "",
+    "category": "Сири",
+    "price": 100.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127705/catalog_list_127705.jpg",
+    "url": "https://www.atbmarket.com/product/krem-sir-180g-president-classic-70-pvannocka"
+  },
+  {
     "name": "Сир напівтвердий 150 г SOT Салямі 45% пластини Польща, газ/упак",
     "unit": "",
     "category": "Сири",
@@ -15398,6 +15420,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/113945/catalog_list_113945.jpg",
     "url": "https://www.atbmarket.com/product/sir-plavlenij-70-g-molendam-vershkoviy-45"
+  },
+  {
+    "name": "Сир твердий 150г Комо Горіховий 50% з волоським горіхом",
+    "unit": "",
+    "category": "Сири",
+    "price": 125.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/113713/catalog_list_113713.jpg",
+    "url": "https://www.atbmarket.com/product/sir-tverdij-150g-komo-gorihovij-50-z-voloskim-gorihom"
   },
   {
     "name": "Сир плавлений 70 г L'extra з ароматом сиру Камамбер 40% фольга",
@@ -15521,6 +15554,28 @@
     "url": "https://www.atbmarket.com/product/produkt-sirnij-plavlenij-120g-sertop-molokovmisnij-z-sirom-edam-40-plastini-pup"
   },
   {
+    "name": "Сир твердий 150 г Комо Вершковий 50% флоу-пак",
+    "unit": "",
+    "category": "Сири",
+    "price": 107.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/75967/catalog_list_75967.jpg",
+    "url": "https://www.atbmarket.com/product/sir-tverdij-150-g-komo-verskovij-50-flou-pak"
+  },
+  {
+    "name": "Сир м'який Карпатська Легенда Бринза вак/уп",
+    "unit": "за кг",
+    "category": "Сири",
+    "price": 499.79,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/72471/catalog_list_72471.jpg",
+    "url": "https://www.atbmarket.com/product/sir-makij-karpatska-legenda-brinza-vakup"
+  },
+  {
     "name": "Сир твердий 150 г Карпатська Легенда Козячий флоупак",
     "unit": "",
     "category": "Сири",
@@ -15563,6 +15618,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/62675/catalog_list_62675.jpg",
     "url": "https://www.atbmarket.com/product/sir-makij-120-g-turek-kamamber-60-kup-polsa"
+  },
+  {
+    "name": "Сир м'який 125 г Яготинська Моццарелла Міні 45% п/ет",
+    "unit": "",
+    "category": "Сири",
+    "price": 91.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/55181/catalog_list_55181.jpg",
+    "url": "https://www.atbmarket.com/product/sir-makij-125-g-agotinska-moccarella-mini-45-pet"
   },
   {
     "name": "Сир напівтвердий 20 г MiniBabybel 45% п/ет",
@@ -15609,6 +15675,17 @@
     "url": "https://www.atbmarket.com/product/produkt-molokovmisnij-sirnij-100-g-siroizka-rozsilnij-palicka-45-vup"
   },
   {
+    "name": "Сир вершковий 150 г Hochland Almette з огірком та зеленню 60,0 % Польща, п/стакан",
+    "unit": "",
+    "category": "Сири",
+    "price": 55.9,
+    "old_price": 90.5,
+    "discount_percent": 38,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/121645/catalog_list_121645.jpg",
+    "url": "https://www.atbmarket.com/product/sir-verskovij-150-g-hochland-almette-z-ogirkom-ta-zelennu-600-pstakan"
+  },
+  {
     "name": "Сир вершковий 150г Hochland Almette 60% п/стакан Польща",
     "unit": "",
     "category": "Сири",
@@ -15631,17 +15708,6 @@
     "url": "https://www.atbmarket.com/product/sir-makij-250-g-de-lucia-maskarpone-80-pvannocka"
   },
   {
-    "name": "Сир напівтвердий 135 г Mlekpol Гауда 45% тертий газ/yпак Польща",
-    "unit": "",
-    "category": "Сири",
-    "price": 59.9,
-    "old_price": 85.9,
-    "discount_percent": 30,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/107549/catalog_list_107549.jpg",
-    "url": "https://www.atbmarket.com/product/sir-napivtverdij-135-g-mlekpol-gauda-45-tertij-gazypak-polsa"
-  },
-  {
     "name": "Сир плавлений 130 г De Luxe Foods&Goods Selected з сиром Емменталь 45 %, пластини п/yп Австрія",
     "unit": "",
     "category": "Сири",
@@ -15651,61 +15717,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/111539/catalog_list_111539.jpg",
     "url": "https://www.atbmarket.com/product/sir-plavlenij-130-g-de-luxe-foodsgoods-selected-z-sirom-emmental-45-plastini-pyp-avstria"
-  },
-  {
-    "name": "Крем-сир 180г President Classic 70% п/ванночка",
-    "unit": "",
-    "category": "Сири",
-    "price": 100.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/127705/catalog_list_127705.jpg",
-    "url": "https://www.atbmarket.com/product/krem-sir-180g-president-classic-70-pvannocka"
-  },
-  {
-    "name": "Сир твердий 150г Комо Горіховий 50% з волоським горіхом",
-    "unit": "",
-    "category": "Сири",
-    "price": 125.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113713/catalog_list_113713.jpg",
-    "url": "https://www.atbmarket.com/product/sir-tverdij-150g-komo-gorihovij-50-z-voloskim-gorihom"
-  },
-  {
-    "name": "Сир твердий 150 г Комо Вершковий 50% флоу-пак",
-    "unit": "",
-    "category": "Сири",
-    "price": 107.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/75967/catalog_list_75967.jpg",
-    "url": "https://www.atbmarket.com/product/sir-tverdij-150-g-komo-verskovij-50-flou-pak"
-  },
-  {
-    "name": "Сир м'який Карпатська Легенда Бринза вак/уп",
-    "unit": "за кг",
-    "category": "Сири",
-    "price": 499.79,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/72471/catalog_list_72471.jpg",
-    "url": "https://www.atbmarket.com/product/sir-makij-karpatska-legenda-brinza-vakup"
-  },
-  {
-    "name": "Сир м'який 125 г Яготинська Моццарелла Міні 45% п/ет",
-    "unit": "",
-    "category": "Сири",
-    "price": 91.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/55181/catalog_list_55181.jpg",
-    "url": "https://www.atbmarket.com/product/sir-makij-125-g-agotinska-moccarella-mini-45-pet"
   },
   {
     "name": "Цукерки 176г Рошен Київ Вечірній",
@@ -15827,17 +15838,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/22855/catalog_list_22855.jpg",
     "url": "https://www.atbmarket.com/product/cukerki-70-g-rosen-yummi-gummi-sour-belts-zelejni"
-  },
-  {
-    "name": "Цукерки 145г Рошен Assortment  Elegant молочний шоколад",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 98.9,
-    "old_price": 179.9,
-    "discount_percent": 45,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/29677/catalog_list_29677.jpg",
-    "url": "https://www.atbmarket.com/product/cukerki-145g-rosen-assortment-elegant-molocnij-sokolad"
   },
   {
     "name": "Цукерки 154г Рошен Assortment Classic чорний шоколад",
@@ -17094,6 +17094,17 @@
     "url": "https://www.atbmarket.com/product/vafli-40-g-polus-choco-shocks-z-gorihom-funduk"
   },
   {
+    "name": "Торт 380г Nonpareil Чизкейк солона карамель к/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 180.9,
+    "old_price": 219.6,
+    "discount_percent": 18,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/101197/catalog_list_101197.jpg",
+    "url": "https://www.atbmarket.com/product/tort-380g-nonpareil-cizkejk-solona-karamel-kup"
+  },
+  {
     "name": "Зефір 350г Жако Класичний",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -17169,6 +17180,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/2907/catalog_list_2907.jpg",
     "url": "https://www.atbmarket.com/product/cukerki-125g-holz-mini-mints-zi-smakom-kavuna"
+  },
+  {
+    "name": "Торт 0,5кг Вацак Фруктова феєрія п/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 185.2,
+    "old_price": 224.5,
+    "discount_percent": 18,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/116479/catalog_list_116479.jpg",
+    "url": "https://www.atbmarket.com/product/tort-05kg-vacak-fruktova-feeria-pup"
   },
   {
     "name": "Цукерки Т Престиж Royal plombir зі смаком полуниці та какао вагові",
@@ -17655,6 +17677,17 @@
     "url": "https://www.atbmarket.com/product/zuvalni-cukerki-45-g-chupa-chups-chew-zi-smakom-polunici-mup"
   },
   {
+    "name": "Вафельні трубочки 140г Рошен Konafetto milk",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 39.8,
+    "old_price": 44.9,
+    "discount_percent": 11,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/29737/catalog_list_29737.jpg",
+    "url": "https://www.atbmarket.com/product/vafelni-trubocki-140g-rosen-konafetto-milk"
+  },
+  {
     "name": "Шоколадні фігурки 25г Рошен Кролик Зимовий фольга",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -17776,6 +17809,28 @@
     "url": "https://www.atbmarket.com/product/pecivo-190g-svoa-linia-cukrove-zagora-do-cau-z-aromatom-prazenogo-moloka"
   },
   {
+    "name": "Торт 115г Вацак Red Velvet  к/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 63.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/115071/catalog_list_115071.jpeg",
+    "url": "https://www.atbmarket.com/product/tort-115g-vacak-red-velvet-kup"
+  },
+  {
+    "name": "Торт 115г Вацак Медовик  к/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 57.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/115069/catalog_list_115069.jpeg",
+    "url": "https://www.atbmarket.com/product/tort-115g-vacak-medovik-kup"
+  },
+  {
     "name": "Пeчивo 215 г День у день Наполеон затяжнe м/уп",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -17796,6 +17851,28 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/113043/catalog_list_113043.jpg",
     "url": "https://www.atbmarket.com/product/draze-82-g-mars-mms-z-arahisom-mup"
+  },
+  {
+    "name": "Цукерки Своя лінія Чарівний віночок вагові",
+    "unit": "за кг",
+    "category": "Кондитерські вироби",
+    "price": 218.39,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/112635/catalog_list_112635.jpg",
+    "url": "https://www.atbmarket.com/product/cukerki-svoa-linia-carivnij-vinocok-vagovi"
+  },
+  {
+    "name": "Тістечко бісквітне 300 г Roshen Золотий ключик м/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 99.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/98109/catalog_list_98109.jpg",
+    "url": "https://www.atbmarket.com/product/tistecko-biskvitne-300-g-rosen-zolotij-klucik-mup"
   },
   {
     "name": "Шоколад 80г Рошен пористий молочний",
@@ -18007,6 +18084,28 @@
     "url": "https://www.atbmarket.com/product/pecivo-100g-svoa-linia-treffi-cukrove-peresarovane-nacinkou-v-konditerskij-glazuri-z-kokosom"
   },
   {
+    "name": "Торт 420г Вацак Наполеон п/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 165.2,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/54063/catalog_list_54063.jpg",
+    "url": "https://www.atbmarket.com/product/tort-420g-vacak-napoleon-pup"
+  },
+  {
+    "name": "Вафлі 216г Рошен Wafers Hazelnut",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 67.2,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/53759/catalog_list_53759.jpg",
+    "url": "https://www.atbmarket.com/product/vafli-216g-rosen-wafers-hazelnut"
+  },
+  {
     "name": "Вафлі 216 г Roshen Wafers какао",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -18192,6 +18291,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/7727/catalog_list_7727.jpg",
     "url": "https://www.atbmarket.com/product/pecivo-135-g-rosen-karolina-zdobne-s-zelejnou-nacinkou-zi-smakom-apelsinu"
+  },
+  {
+    "name": "Печиво 135 г Рошен Lovita здобне с желейною начинкою зі смаком малини м/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 45.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/7726/catalog_list_7726.jpg",
+    "url": "https://www.atbmarket.com/product/pecivo-135-g-rosen-karolina-zdobne-s-zelejnou-nacinkou-zi-smakom-malini"
   },
   {
     "name": "Карамeль 11 г Chupa Chups Фруктoва асoртi",
@@ -18623,6 +18733,17 @@
     "url": "https://www.atbmarket.com/product/zuvalna-gumka-1575-g-mentos-roll-pure-white-mup"
   },
   {
+    "name": "Торт 400г TARTA Йогуртовий Вишневий к/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 238.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/115491/catalog_list_115491.jpg",
+    "url": "https://www.atbmarket.com/product/tort-400g-tarta-jogurtovij-visnevij-kup"
+  },
+  {
     "name": "Торт 400г Nonpareil Пінчер з вишнею к/уп",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -18687,17 +18808,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/114163/catalog_list_114163.jpg",
     "url": "https://www.atbmarket.com/product/vafli-45-g-joe-big-zi-smakom-kakao-v-temnij-glazuri-mup"
-  },
-  {
-    "name": "Вафлі 45 г Balaton XXL в молочній глазурі м/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 27.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/114161/catalog_list_114161.jpg",
-    "url": "https://www.atbmarket.com/product/vafli-45-g-balaton-xxl-v-molocnij-glazuri-mup"
   },
   {
     "name": "Рулет 170г Своя лінія бісквітний  з персиковою начинкою",
@@ -20295,6 +20405,17 @@
     "url": "https://www.atbmarket.com/product/rulet-250-g-vacak-persik-pup"
   },
   {
+    "name": "Торт 0,5 кг Вацак Медова ягідка п/уп",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 239.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/28163/catalog_list_28163.jpg",
+    "url": "https://www.atbmarket.com/product/tort-05-kg-vacak-medova-agidka-pup"
+  },
+  {
     "name": "Тістечко бісквітне-cендвіч 150 г Milka з начинкою вкрите молочним шоколадом",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -20392,6 +20513,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/22935/catalog_list_22935.jpg",
     "url": "https://www.atbmarket.com/product/sokolad-85-g-svitoc-desert-cornij-smak-tiramisu"
+  },
+  {
+    "name": "Тістечко бісквітне 270 г Рошен Too Cool Milk Party",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 99.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/22835/catalog_list_22835.jpg",
+    "url": "https://www.atbmarket.com/product/tistecko-biskvitne-270-g-rosen-too-cool-milk-party"
   },
   {
     "name": "Шоколад 100 г Millennium favorite 99 % чорний",
@@ -20823,6 +20955,17 @@
     "url": "https://www.atbmarket.com/product/sokolad-100g-millennium-favorite-brut-cornij"
   },
   {
+    "name": "Цукерки 145г Рошен Assortment  Elegant молочний шоколад",
+    "unit": "",
+    "category": "Кондитерські вироби",
+    "price": 98.9,
+    "old_price": 179.9,
+    "discount_percent": 45,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/29677/catalog_list_29677.jpg",
+    "url": "https://www.atbmarket.com/product/cukerki-145g-rosen-assortment-elegant-molocnij-sokolad"
+  },
+  {
     "name": "Печиво 176 г Oрео з какао та кремовою начинкою ванільного смаку м/уп",
     "unit": "",
     "category": "Кондитерські вироби",
@@ -20856,81 +20999,15 @@
     "url": "https://www.atbmarket.com/product/nabip-podapunkovij-560g-roshen-rizdvanij-armarok-kup"
   },
   {
-    "name": "Торт 380г Nonpareil Чизкейк солона карамель к/уп",
+    "name": "Вафлі 45 г Balaton XXL в молочній глазурі м/уп",
     "unit": "",
     "category": "Кондитерські вироби",
-    "price": 180.9,
-    "old_price": 219.6,
-    "discount_percent": 18,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/101197/catalog_list_101197.jpg",
-    "url": "https://www.atbmarket.com/product/tort-380g-nonpareil-cizkejk-solona-karamel-kup"
-  },
-  {
-    "name": "Торт 0,5кг Вацак Фруктова феєрія п/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 185.2,
-    "old_price": 224.5,
-    "discount_percent": 18,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/116479/catalog_list_116479.jpg",
-    "url": "https://www.atbmarket.com/product/tort-05kg-vacak-fruktova-feeria-pup"
-  },
-  {
-    "name": "Торт 115г Вацак Red Velvet  к/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 63.4,
+    "price": 27.6,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/115071/catalog_list_115071.jpeg",
-    "url": "https://www.atbmarket.com/product/tort-115g-vacak-red-velvet-kup"
-  },
-  {
-    "name": "Торт 115г Вацак Медовик  к/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 57.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/115069/catalog_list_115069.jpeg",
-    "url": "https://www.atbmarket.com/product/tort-115g-vacak-medovik-kup"
-  },
-  {
-    "name": "Торт 420г Вацак Наполеон п/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 165.2,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/54063/catalog_list_54063.jpg",
-    "url": "https://www.atbmarket.com/product/tort-420g-vacak-napoleon-pup"
-  },
-  {
-    "name": "Вафлі 216г Рошен Wafers Hazelnut",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 67.2,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/53759/catalog_list_53759.jpg",
-    "url": "https://www.atbmarket.com/product/vafli-216g-rosen-wafers-hazelnut"
-  },
-  {
-    "name": "Торт 400г TARTA Йогуртовий Вишневий к/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 238.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/115491/catalog_list_115491.jpg",
-    "url": "https://www.atbmarket.com/product/tort-400g-tarta-jogurtovij-visnevij-kup"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/114161/catalog_list_114161.jpg",
+    "url": "https://www.atbmarket.com/product/vafli-45-g-balaton-xxl-v-molocnij-glazuri-mup"
   },
   {
     "name": "Цукерки Eletat жувальні тоффі яблуко, вишня, кола, арбуз, полуниця, апельсин вагові Туреччина",
@@ -20986,17 +21063,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/32859/catalog_list_32859.jpg",
     "url": "https://www.atbmarket.com/product/pasta-200-g-nutella-sokoladnogorihova-stbanka"
-  },
-  {
-    "name": "Торт 0,5 кг Вацак Медова ягідка п/уп",
-    "unit": "",
-    "category": "Кондитерські вироби",
-    "price": 239.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/28163/catalog_list_28163.jpg",
-    "url": "https://www.atbmarket.com/product/tort-05-kg-vacak-medova-agidka-pup"
   },
   {
     "name": "Цукерки 125 г Любімов молочний шоколад",
@@ -21186,6 +21252,17 @@
     "url": "https://www.atbmarket.com/product/forel-100-g-svoa-linia-slabosolona-skibocki-bez-skiri-vakupak"
   },
   {
+    "name": "Сьомга 100 г Своя Лінія слабосолона скибочки без шкіри вак/упак( КІТ)",
+    "unit": "",
+    "category": "Риба і морепродукти",
+    "price": 109.9,
+    "old_price": 153.4,
+    "discount_percent": 28,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/116117/catalog_list_116117.jpg",
+    "url": "https://www.atbmarket.com/product/somga-100-g-svoa-linia-slabosolona-skibocki-bez-skiri-vakupak-kit"
+  },
+  {
     "name": "Морський коктейль 400 г Своя Лінія глазурований с/м вак/упак",
     "unit": "",
     "category": "Риба і морепродукти",
@@ -21208,6 +21285,17 @@
     "url": "https://www.atbmarket.com/product/asorti-z-moreproduktiv-300-g-norven-oholodzene-varene-pkont"
   },
   {
+    "name": "Креветка 330 г Norven ціла охолоджена варена (20-40) п/конт",
+    "unit": "",
+    "category": "Риба і морепродукти",
+    "price": 179.5,
+    "old_price": 239.5,
+    "discount_percent": 25,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/72563/catalog_list_72563.jpg",
+    "url": "https://www.atbmarket.com/product/krevetka-330-g-norven-cila-oholodzena-varena-20-40-pkont"
+  },
+  {
     "name": "М'ясо креветки 400 г Своя лінія варено-морожене глазуроване",
     "unit": "",
     "category": "Риба і морепродукти",
@@ -21228,6 +21316,28 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/103259/catalog_list_103259.jpg",
     "url": "https://www.atbmarket.com/product/hek-den-u-den-file-sm-ns-pet"
+  },
+  {
+    "name": "Масляна 80 г K.I.T х/к скибочки вак/упак",
+    "unit": "",
+    "category": "Риба і морепродукти",
+    "price": 80.9,
+    "old_price": 104.4,
+    "discount_percent": 23,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/80445/catalog_list_80445.jpg",
+    "url": "https://www.atbmarket.com/product/maslana-80-g-kit-hk-skibocki-vakupak"
+  },
+  {
+    "name": "Сьомга 350 г Norven охолоджена філе-порції н/ш п/конт",
+    "unit": "",
+    "category": "Риба і морепродукти",
+    "price": 359.9,
+    "old_price": 459.9,
+    "discount_percent": 22,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/117839/catalog_list_117839.jpg",
+    "url": "https://www.atbmarket.com/product/somga-350-g-norven-oholodzena-file-porcii-ns-pkont"
   },
   {
     "name": "Крабові палички 250 г De Luxe Foods&Goods Selected 40%  заморожені п/етилен, , Латвія",
@@ -21406,6 +21516,17 @@
     "url": "https://www.atbmarket.com/product/oseledec-ribnica-slsol-300-vakupak"
   },
   {
+    "name": "Скумбрія Norven з/г х/к пл/упак",
+    "unit": "за кг",
+    "category": "Риба і морепродукти",
+    "price": 736.49,
+    "old_price": 779.99,
+    "discount_percent": 6,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/112251/catalog_list_112251.jpg",
+    "url": "https://www.atbmarket.com/product/skumbria-norven-zg-hk-plupak"
+  },
+  {
     "name": "Скумбрія 300-500 Рибниця б/г х/к вак/упак",
     "unit": "за кг",
     "category": "Риба і морепродукти",
@@ -21582,6 +21703,17 @@
     "url": "https://www.atbmarket.com/product/mintaj-den-u-den-file-sm-ns-pet"
   },
   {
+    "name": "Морський коктейль 190 г Norven охолоджений варений п/конт",
+    "unit": "",
+    "category": "Риба і морепродукти",
+    "price": 175.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/117847/catalog_list_117847.jpg",
+    "url": "https://www.atbmarket.com/product/morskij-koktejl-190-g-norven-oholodzenij-varenij-pkont"
+  },
+  {
     "name": "М'ясо мідії 170г Norven охолоджeні вaрeні п/конт",
     "unit": "",
     "category": "Риба і морепродукти",
@@ -21635,6 +21767,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/113021/catalog_list_113021.jpg",
     "url": "https://www.atbmarket.com/product/preservi-200g-svoa-linia-maso-midij-v-olii-z-pranosami"
+  },
+  {
+    "name": "Скумбрія Norven сл/сол з/г пл/упак",
+    "unit": "за кг",
+    "category": "Риба і морепродукти",
+    "price": 758.99,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/112923/catalog_list_112923.jpg",
+    "url": "https://www.atbmarket.com/product/skumbria-norven-slsol-zg-plupak"
   },
   {
     "name": "Нототенія Norven тушка с/м б/г б/х б/п п/ет",
@@ -21725,17 +21868,6 @@
     "url": "https://www.atbmarket.com/product/telapia-veladis-file-bs-sm-pet"
   },
   {
-    "name": "Креветка 230 г Norven ціла охолоджена варена п/конт",
-    "unit": "",
-    "category": "Риба і морепродукти",
-    "price": 131.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/102035/catalog_list_102035.jpg",
-    "url": "https://www.atbmarket.com/product/krevetka-230-g-norven-cila-oholodzena-varena-pkont"
-  },
-  {
     "name": "Креветка 170 г Norven очищена охолоджена варена з соусом",
     "unit": "",
     "category": "Риба і морепродукти",
@@ -21778,6 +21910,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/89019/catalog_list_89019.jpg",
     "url": "https://www.atbmarket.com/product/okun-norven-file-sm-pet"
+  },
+  {
+    "name": "Плітка (плотва) Aris в'ялена",
+    "unit": "за кг",
+    "category": "Риба і морепродукти",
+    "price": 835.99,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/88213/catalog_list_88213.jpg",
+    "url": "https://www.atbmarket.com/product/plitka-plotva-aris-valena"
   },
   {
     "name": "Ікра 95 г Alaska Wild нерки солона з/б",
@@ -21868,17 +22011,6 @@
     "url": "https://www.atbmarket.com/product/kotleti-400-g-master-fish-ribni-z-cervonoi-ribi-smazeni-zamorozeni"
   },
   {
-    "name": "Набір для супу із червоної риби",
-    "unit": "за кг",
-    "category": "Риба і морепродукти",
-    "price": 159.85,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/11642/catalog_list_11642.jpg",
-    "url": "https://www.atbmarket.com/product/nabir-dla-supu-iz-cervonoi-ribi"
-  },
-  {
     "name": "Минтай тушка 300-700 б/г з/п б/х  (ЮФК)",
     "unit": "за кг",
     "category": "Риба і морепродукти",
@@ -21912,28 +22044,6 @@
     "url": "https://www.atbmarket.com/product/krabovi-palicki-zamorozeni-250-g-svoa-linia-40-petilen-litva"
   },
   {
-    "name": "Сьомга 100 г Своя Лінія слабосолона скибочки без шкіри вак/упак( КІТ)",
-    "unit": "",
-    "category": "Риба і морепродукти",
-    "price": 109.9,
-    "old_price": 153.4,
-    "discount_percent": 28,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/116117/catalog_list_116117.jpg",
-    "url": "https://www.atbmarket.com/product/somga-100-g-svoa-linia-slabosolona-skibocki-bez-skiri-vakupak-kit"
-  },
-  {
-    "name": "Креветка 330 г Norven ціла охолоджена варена (20-40) п/конт",
-    "unit": "",
-    "category": "Риба і морепродукти",
-    "price": 179.5,
-    "old_price": 239.5,
-    "discount_percent": 25,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/72563/catalog_list_72563.jpg",
-    "url": "https://www.atbmarket.com/product/krevetka-330-g-norven-cila-oholodzena-varena-20-40-pkont"
-  },
-  {
     "name": "Пресерви 180 г Своя лінія Оселедець філе-шматочки в олії п/банка (Крамар)",
     "unit": "",
     "category": "Риба і морепродукти",
@@ -21956,37 +22066,15 @@
     "url": "https://www.atbmarket.com/product/preservi-500g-svoa-linia-oseledec-file-smatocki-v-olii-pbanka-kramar"
   },
   {
-    "name": "Масляна 80 г K.I.T х/к скибочки вак/упак",
-    "unit": "",
-    "category": "Риба і морепродукти",
-    "price": 80.9,
-    "old_price": 104.4,
-    "discount_percent": 23,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/80445/catalog_list_80445.jpg",
-    "url": "https://www.atbmarket.com/product/maslana-80-g-kit-hk-skibocki-vakupak"
-  },
-  {
-    "name": "Сьомга 350 г Norven охолоджена філе-порції н/ш п/конт",
-    "unit": "",
-    "category": "Риба і морепродукти",
-    "price": 359.9,
-    "old_price": 459.9,
-    "discount_percent": 22,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117839/catalog_list_117839.jpg",
-    "url": "https://www.atbmarket.com/product/somga-350-g-norven-oholodzena-file-porcii-ns-pkont"
-  },
-  {
-    "name": "Скумбрія Norven з/г х/к пл/упак",
+    "name": "Дорада Norven охолоджена патрана",
     "unit": "за кг",
     "category": "Риба і морепродукти",
-    "price": 736.49,
-    "old_price": 779.99,
-    "discount_percent": 6,
+    "price": 739.99,
+    "old_price": 799.99,
+    "discount_percent": 8,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/112251/catalog_list_112251.jpg",
-    "url": "https://www.atbmarket.com/product/skumbria-norven-zg-hk-plupak"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/90185/catalog_list_90185.jpg",
+    "url": "https://www.atbmarket.com/product/dorada-norven-oholodzena-patrana"
   },
   {
     "name": "Продукт 180 г Своя лінія з ікрою океанічної риби та лососем ск/банка",
@@ -22011,17 +22099,6 @@
     "url": "https://www.atbmarket.com/product/ikra-250g-vomond-imitovana-zi-smakom-lososa-doj-pak"
   },
   {
-    "name": "Морський коктейль 190 г Norven охолоджений варений п/конт",
-    "unit": "",
-    "category": "Риба і морепродукти",
-    "price": 175.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117847/catalog_list_117847.jpg",
-    "url": "https://www.atbmarket.com/product/morskij-koktejl-190-g-norven-oholodzenij-varenij-pkont"
-  },
-  {
     "name": "Минтай 400г Norven охолоджений філе б/ш п/конт",
     "unit": "",
     "category": "Риба і морепродукти",
@@ -22031,17 +22108,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/117803/catalog_list_117803.jpg",
     "url": "https://www.atbmarket.com/product/mintaj-400g-norven-oholodzenij-file-bs-pkont"
-  },
-  {
-    "name": "Скумбрія Norven сл/сол з/г пл/упак",
-    "unit": "за кг",
-    "category": "Риба і морепродукти",
-    "price": 758.99,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/112923/catalog_list_112923.jpg",
-    "url": "https://www.atbmarket.com/product/skumbria-norven-slsol-zg-plupak"
   },
   {
     "name": "Хек тушка напівпатраний День у День с/м б/г п/ет( Айсберг)",
@@ -22066,15 +22132,15 @@
     "url": "https://www.atbmarket.com/product/skumbria-den-u-den-atlanticna-sm-zg-pet-ajsberg"
   },
   {
-    "name": "Плітка (плотва) Aris в'ялена",
-    "unit": "за кг",
+    "name": "Креветка 230 г Norven ціла охолоджена варена п/конт",
+    "unit": "",
     "category": "Риба і морепродукти",
-    "price": 835.99,
+    "price": 131.6,
     "old_price": null,
     "discount_percent": null,
     "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/88213/catalog_list_88213.jpg",
-    "url": "https://www.atbmarket.com/product/plitka-plotva-aris-valena"
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/102035/catalog_list_102035.jpg",
+    "url": "https://www.atbmarket.com/product/krevetka-230-g-norven-cila-oholodzena-varena-pkont"
   },
   {
     "name": "Вомер Рибниця",
@@ -22108,6 +22174,17 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/11665/catalog_list_11665.jpg",
     "url": "https://www.atbmarket.com/product/kambala-norven-tuska"
+  },
+  {
+    "name": "Набір для супу із червоної риби",
+    "unit": "за кг",
+    "category": "Риба і морепродукти",
+    "price": 159.85,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": true,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/11642/catalog_list_11642.jpg",
+    "url": "https://www.atbmarket.com/product/nabir-dla-supu-iz-cervonoi-ribi"
   },
   {
     "name": "Міні-хлібці 90 г Trapeza пшеничні зі смаком Гриби в сметані та Телятина з аджикою м/уп",
@@ -22671,6 +22748,17 @@
     "url": "https://www.atbmarket.com/product/hlib-450-g-kulinici-domasnij-polovinka-narizanij-1g2g-pet"
   },
   {
+    "name": "Батон 350 г Кулиничі Нива нарізаний в/г п/ет",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 24.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/70505/catalog_list_70505.jpg",
+    "url": "https://www.atbmarket.com/product/baton-350-g-kulinici-niva-narizanij-vg-pet"
+  },
+  {
     "name": "Хліб 0,65 кг Кулиничі Західний нарізаний ж/пш п/ет",
     "unit": "",
     "category": "Хлібобулочні вироби",
@@ -22713,6 +22801,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/47279/catalog_list_47279.jpg",
     "url": "https://www.atbmarket.com/product/ciabatta-155g"
+  },
+  {
+    "name": "Хліб 400 г Agrola Трипільський нарізаний ж/пш п/ет",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 39.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/34131/catalog_list_34131.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-400g-hlibna-hata-borodinskij-miks-narizanij"
   },
   {
     "name": "Сушки 250г БКК П’ятачок",
@@ -22946,6 +23045,17 @@
     "url": "https://www.atbmarket.com/product/hlib-300-g-agrola-ukrainckij-toctovij-z-grecanim-borosnom-pet"
   },
   {
+    "name": "Хлiб 0,6 кг Agrola Монастирський ж/пш пaп/уп",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 32.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/117043/catalog_list_117043.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-06-kg-agrola-monastirskij-zps-papup"
+  },
+  {
     "name": "Сухарi 300 г Рoзумний вибiр з рoдзинками п/eт",
     "unit": "",
     "category": "Хлібобулочні вироби",
@@ -23065,6 +23175,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/109083/catalog_list_109083.png",
     "url": "https://www.atbmarket.com/product/mini-z-corniceu-f-bezup-gp"
+  },
+  {
+    "name": "Булка 150 г Кpиcтинопіль хліб Завиток маково-горіховий п/ет",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 26.0,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/108227/catalog_list_108227.jpg",
+    "url": "https://www.atbmarket.com/product/bulka-150-g-kpictinopil-hlib-zavitok-makovo-gorihovij-pet"
   },
   {
     "name": "Булка 150 г Кpиcтинопіль хліб Вузлик з повидлом п/ет",
@@ -23430,6 +23551,17 @@
     "url": "https://www.atbmarket.com/product/hlib-450-g-teremno-pokrovskij-zps-pet"
   },
   {
+    "name": "Хліб 0,5 кг Agrola Галицький",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 34.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/34135/catalog_list_34135.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-05-kg-agrola-galickij"
+  },
+  {
     "name": "Батон 400г Agrola Сихівський",
     "unit": "",
     "category": "Хлібобулочні вироби",
@@ -23551,6 +23683,28 @@
     "url": "https://www.atbmarket.com/product/hlibci-100g-dla-vas-klasicni"
   },
   {
+    "name": "Хліб 400г Agrola Львів Заварний з соняшниковим насінням",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 41.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/1297/catalog_list_1297.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-400g-agrola-lviv-zavarnij-z-sonasnikovim-nasinnam"
+  },
+  {
+    "name": "Хліб 0,6 кг Agrola Особливий нарізаний 1 г",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 33.6,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/1296/catalog_list_1296.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-06-kg-agrola-osoblivij-narizanij-1-g"
+  },
+  {
     "name": "Хліб 400г Агробізнес Фуршетний зерновий різаний",
     "unit": "",
     "category": "Хлібобулочні вироби",
@@ -23595,6 +23749,39 @@
     "url": "https://www.atbmarket.com/product/hlib-05-kg-kristinopil-hlib-monastirskij-narizanij"
   },
   {
+    "name": "Хліб 400г Agrola Львів Заварний",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 39.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/771/catalog_list_771.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-400g-agrola-lviv-zavarnij"
+  },
+  {
+    "name": "Булочка 300г Agrola Завиток Український з маком",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 52.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/770/catalog_list_770.jpg",
+    "url": "https://www.atbmarket.com/product/bulocka-300g-agrola-zavitok-ukrainskij-z-makom"
+  },
+  {
+    "name": "Хліб 0,7 кг Agrola Стрілецбкий нарізаний",
+    "unit": "",
+    "category": "Хлібобулочні вироби",
+    "price": 39.2,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/766/catalog_list_766.jpg",
+    "url": "https://www.atbmarket.com/product/hlib-07-kg-agrola-strileckij-zitno-psenicnij-narizanij-pet"
+  },
+  {
     "name": "Хліб 450г Агробізнес Український заварний",
     "unit": "",
     "category": "Хлібобулочні вироби",
@@ -23628,50 +23815,6 @@
     "url": "https://www.atbmarket.com/product/baget-300g-francuzkij-k-bezup-gp"
   },
   {
-    "name": "Батон 350 г Кулиничі Нива нарізаний в/г п/ет",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 24.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/70505/catalog_list_70505.jpg",
-    "url": "https://www.atbmarket.com/product/baton-350-g-kulinici-niva-narizanij-vg-pet"
-  },
-  {
-    "name": "Хліб 400 г Agrola Трипільський нарізаний ж/пш п/ет",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 39.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/34131/catalog_list_34131.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-400g-hlibna-hata-borodinskij-miks-narizanij"
-  },
-  {
-    "name": "Хлiб 0,6 кг Agrola Монастирський ж/пш пaп/уп",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 32.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117043/catalog_list_117043.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-06-kg-agrola-monastirskij-zps-papup"
-  },
-  {
-    "name": "Булка 150 г Кpиcтинопіль хліб Завиток маково-горіховий п/ет",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 26.0,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/108227/catalog_list_108227.jpg",
-    "url": "https://www.atbmarket.com/product/bulka-150-g-kpictinopil-hlib-zavitok-makovo-gorihovij-pet"
-  },
-  {
     "name": "Вафельний кошик 22 г День у День м/уп",
     "unit": "",
     "category": "Хлібобулочні вироби",
@@ -23681,72 +23824,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/82189/catalog_list_82189.jpg",
     "url": "https://www.atbmarket.com/product/vafelnij-kosik-22-g-den-u-den-mup"
-  },
-  {
-    "name": "Хліб 0,5 кг Agrola Галицький",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 34.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/34135/catalog_list_34135.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-05-kg-agrola-galickij"
-  },
-  {
-    "name": "Хліб 400г Agrola Львів Заварний з соняшниковим насінням",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 41.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/1297/catalog_list_1297.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-400g-agrola-lviv-zavarnij-z-sonasnikovim-nasinnam"
-  },
-  {
-    "name": "Хліб 0,6 кг Agrola Особливий нарізаний 1 г",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 33.6,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/1296/catalog_list_1296.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-06-kg-agrola-osoblivij-narizanij-1-g"
-  },
-  {
-    "name": "Хліб 400г Agrola Львів Заварний",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 39.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/771/catalog_list_771.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-400g-agrola-lviv-zavarnij"
-  },
-  {
-    "name": "Булочка 300г Agrola Завиток Український з маком",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 52.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/770/catalog_list_770.jpg",
-    "url": "https://www.atbmarket.com/product/bulocka-300g-agrola-zavitok-ukrainskij-z-makom"
-  },
-  {
-    "name": "Хліб 0,7 кг Agrola Стрілецбкий нарізаний",
-    "unit": "",
-    "category": "Хлібобулочні вироби",
-    "price": 39.2,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/766/catalog_list_766.jpg",
-    "url": "https://www.atbmarket.com/product/hlib-07-kg-agrola-strileckij-zitno-psenicnij-narizanij-pet"
   },
   {
     "name": "Морозиво 110 г Київський пломбір ваф.ріжок карт/уп",
@@ -25498,17 +25575,6 @@
     "url": "https://www.atbmarket.com/product/visna-400g-svoa-linia-svidkozamorozena"
   },
   {
-    "name": "Піца 363г ALBERTO чотири сири",
-    "unit": "",
-    "category": "Заморожені продукти",
-    "price": 93.9,
-    "old_price": 138.9,
-    "discount_percent": 32,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/17339/catalog_list_17339.jpg",
-    "url": "https://www.atbmarket.com/product/pica-363g-alberto-cotiri-siri"
-  },
-  {
     "name": "Морозиво 0,75 кг Хрещатик пломбір 15% п/ет",
     "unit": "",
     "category": "Заморожені продукти",
@@ -26983,6 +27049,28 @@
     "url": "https://www.atbmarket.com/product/caj-80g-de-luxe-foodsgoods-selected-cornij-cejlonskij-krupnij-list"
   },
   {
+    "name": "Цикорій 90 г Своя лінія розчинний порошкоподібний з чорницею",
+    "unit": "",
+    "category": "Кава, чай",
+    "price": 60.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127915/catalog_list_127915.jpg",
+    "url": "https://www.atbmarket.com/product/cikorij-90-g-svoa-linia-rozcinnij-poroskopodibnij-z-corniceu"
+  },
+  {
+    "name": "Цикорій 90г Своя Лінія розчинний порошкоподібний",
+    "unit": "",
+    "category": "Кава, чай",
+    "price": 56.8,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127913/catalog_list_127913.jpg",
+    "url": "https://www.atbmarket.com/product/cikorij-90g-svoa-linia-rozcinnij-poroskopodibnij"
+  },
+  {
     "name": "Какао-порошок 80 г День у  День  м/уп",
     "unit": "",
     "category": "Кава, чай",
@@ -27146,6 +27234,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/100051/catalog_list_100051.jpg",
     "url": "https://www.atbmarket.com/product/kava-200g-jacobs-kraftig-rozcinna-sublimovana-mup"
+  },
+  {
+    "name": "Напій кавовий 450 г Jacobs Caramel Latte розчинний з цукром та підсолоджувачем 3в1, м/уп",
+    "unit": "",
+    "category": "Кава, чай",
+    "price": 286.3,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/100049/catalog_list_100049.jpg",
+    "url": "https://www.atbmarket.com/product/napij-kavovij-450-g-jacobs-caramel-latte-rozcinnij-z-cukrom-ta-pidsolodzuvacem-3v1-mup"
   },
   {
     "name": "Кава розчинна 220 г Розумний вибір Coffee Strong  гранульована м/уп",
@@ -27599,17 +27698,6 @@
     "url": "https://www.atbmarket.com/product/napij-100g-galka-galic-ranok-rozcinnij-poroskopodibnij-z-ekstraktom-z-korena-cikoriu"
   },
   {
-    "name": "Цикорій 90 г Своя лінія розчинний порошкоподібний з чорницею",
-    "unit": "",
-    "category": "Кава, чай",
-    "price": 60.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/13395/catalog_list_13395.jpg",
-    "url": "https://www.atbmarket.com/product/cikorij-90-g-svoa-linia-rozcinnij-poroskopodibnij-z-corniceu"
-  },
-  {
     "name": "Напої з молоком 40г Юнга Какао, Кава",
     "unit": "",
     "category": "Кава, чай",
@@ -27652,17 +27740,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/3465/catalog_list_3465.jpg",
     "url": "https://www.atbmarket.com/product/caj-100g-de-luxe-foodsgoods-selected-zelenij-listovij-kitajskij-z-aromatom-moloka"
-  },
-  {
-    "name": "Цикорій 90г Своя Лінія розчинний порошкоподібний",
-    "unit": "",
-    "category": "Кава, чай",
-    "price": 56.8,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/2680/catalog_list_2680.jpg",
-    "url": "https://www.atbmarket.com/product/cikorij-90g-svoa-linia-rozcinnij-poroskopodibnij"
   },
   {
     "name": "Чай 80г De Luxe F&G Selected зелений з цитрусом та пелюстками квітів",
@@ -28424,6 +28501,149 @@
     "url": "https://www.atbmarket.com/product/zovtij-smugastik-36g-svoa-linia-susenij-solonij"
   },
   {
+    "name": "Чипси 90 г Doritos кукурудзяні зі смаком сметани м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 66.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/128015/catalog_list_128015.png",
+    "url": "https://www.atbmarket.com/product/cipsi-90-g-doritos-kukurudzani-zi-smakom-smetani-mup"
+  },
+  {
+    "name": "Чипси 120 г Lay's картопляні з сіллю м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 90.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127995/catalog_list_127995.png",
+    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-z-sillu-mup"
+  },
+  {
+    "name": "Чипси 95 г Lay's MAX картопляні зі смаком чилі та лайму м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 75.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127991/catalog_list_127991.png",
+    "url": "https://www.atbmarket.com/product/cipsi-95-g-lays-max-kartoplani-zi-smakom-cili-ta-lajmu-mup"
+  },
+  {
+    "name": "Чипси 95 г Lay's MAX картопляні зі смаком лобстера рифлені м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 75.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127989/catalog_list_127989.png",
+    "url": "https://www.atbmarket.com/product/cipsi-95-g-lays-max-kartoplani-zi-smakom-lobstera-rifleni-mup"
+  },
+  {
+    "name": "Сухарики 90 г ХрумTeam Багет зі смаком сметани і зелені м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 32.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127987/catalog_list_127987.png",
+    "url": "https://www.atbmarket.com/product/suhariki-90-g-hrumteam-baget-zi-smakom-smetani-i-zeleni-mup"
+  },
+  {
+    "name": "Сухарики 90 г ХрумTeam Багет зі смаком королівського краба м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 32.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127985/catalog_list_127985.png",
+    "url": "https://www.atbmarket.com/product/suhariki-90-g-hrumteam-baget-zi-smakom-korolivskogo-kraba-mup"
+  },
+  {
+    "name": "Чипси 120 г Lay's картопляні зі смаком реберець гриль м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 90.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127981/catalog_list_127981.png",
+    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-reberec-gril-mup"
+  },
+  {
+    "name": "Чипси 110 г Lay's Baked картопляні запечені зі смаком лисичок у сметані м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 105.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127975/catalog_list_127975.png",
+    "url": "https://www.atbmarket.com/product/cipsi-110-g-lays-baked-kartoplani-zapeceni-zi-smakom-lisicok-u-smetani-mup"
+  },
+  {
+    "name": "Чипси 110 г Lay's Baked картопляні запечені зі смаком йогурту з травами м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 105.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127973/catalog_list_127973.png",
+    "url": "https://www.atbmarket.com/product/cipsi-110-g-lays-baked-kartoplani-zapeceni-zi-smakom-jogurtu-z-travami-mup"
+  },
+  {
+    "name": "Чипси 90 г Doritos кукурудзяні зі смаком сиру м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 66.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127971/catalog_list_127971.png",
+    "url": "https://www.atbmarket.com/product/cipsi-90-g-doritos-kukurudzani-zi-smakom-siru-mup"
+  },
+  {
+    "name": "Чипси 120 г Lay's картопляні зі смаком сметани та зелені м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 90.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127969/catalog_list_127969.png",
+    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-smetani-ta-zeleni"
+  },
+  {
+    "name": "Чипси 120 г Lay's картопляні зі смаком крабу м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 90.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127967/catalog_list_127967.png",
+    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-krabu"
+  },
+  {
+    "name": "Чіпси 120г Lay's Сир чеддер і цибуля",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 90.4,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127953/catalog_list_127953.png",
+    "url": "https://www.atbmarket.com/product/cipsi-120g-lays-sir-cedder-i-cibula"
+  },
+  {
     "name": "Чипси 60 г Livity з рису з додаванням чіа, кіноа та чебрецю м/уп",
     "unit": "",
     "category": "Чипси, снеки",
@@ -28468,50 +28688,6 @@
     "url": "https://www.atbmarket.com/product/arahis-120-g-svoa-linia-smazenij-solonij-zi-smakom-telatina-z-adzikou-mup"
   },
   {
-    "name": "Чипси 120 г Lay's картопляні зі смаком реберець гриль м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 90.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/119659/catalog_list_119659.png",
-    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-reberec-gril-mup"
-  },
-  {
-    "name": "Чипси 120 г Lay's картопляні зі смаком сметани та зелені м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 90.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/119657/catalog_list_119657.png",
-    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-smetani-ta-zeleni"
-  },
-  {
-    "name": "Чипси 120 г Lay's картопляні зі смаком крабу м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 90.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/119655/catalog_list_119655.png",
-    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-krabu"
-  },
-  {
-    "name": "Чіпси 120г Lay's Сир чеддер і цибуля",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 90.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/119653/catalog_list_119653.png",
-    "url": "https://www.atbmarket.com/product/cipsi-120g-lays-sir-cedder-i-cibula"
-  },
-  {
     "name": "Чіпси 165г PRINGLES картопляні зі смаком сметани та цибулі",
     "unit": "",
     "category": "Чипси, снеки",
@@ -28545,17 +28721,6 @@
     "url": "https://www.atbmarket.com/product/arahis-70g-big-bob-smazenij-solonij-v-hrustkij-obolonci-zi-smakom-percu-cili"
   },
   {
-    "name": "Чипси 120 г Lay's картопляні з сіллю м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 90.4,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/113659/catalog_list_113659.jpg",
-    "url": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-z-sillu-mup"
-  },
-  {
     "name": "Чипси 110 г CHIPSTERS картопляні зі смаком \"Пекельний халапеньо\" м/уп",
     "unit": "",
     "category": "Чипси, снеки",
@@ -28565,6 +28730,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/113633/catalog_list_113633.jpg",
     "url": "https://www.atbmarket.com/product/cipsi-110-g-chipsters-kartoplani-zi-smakom-pekelnij-halapeno-mup"
+  },
+  {
+    "name": "Попкорн 120 г Своя Лінія солоний зі смаком бекону м/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 46.9,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/111091/catalog_list_111091.jpg",
+    "url": "https://www.atbmarket.com/product/popkorn-120-g-svoa-linia-solonij-zi-smakom-bekonu-mup"
   },
   {
     "name": "Чипси 110 г CHIPSTERS картопляні зі смаком сиру м/уп",
@@ -28578,6 +28754,17 @@
     "url": "https://www.atbmarket.com/product/cipsi-110-g-chipsters-kartoplani-zi-smakom-siru-mup"
   },
   {
+    "name": "Чипси 165 г Своя Лінія MR CHIPPITO картопляні зі смаком сметани та цибулі к/уп",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 131.7,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/98189/catalog_list_98189.jpg",
+    "url": "https://www.atbmarket.com/product/cipsi-165-g-svoa-linia-mr-chippito-kartoplani-zi-smakom-smetani-ta-cibuli-kup"
+  },
+  {
     "name": "Чипси 165 г Своя Лінія MR CHIPPITO картопляні Оригінальні з морською сіллю к/уп",
     "unit": "",
     "category": "Чипси, снеки",
@@ -28587,28 +28774,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/98187/catalog_list_98187.jpg",
     "url": "https://www.atbmarket.com/product/cipsi-165-g-svoa-linia-mr-chippito-kartoplani-originalni-z-morskou-sillu-kup"
-  },
-  {
-    "name": "Сухарики 90 г ХрумTeam Багет зі смаком сметани і зелені м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 32.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/95133/catalog_list_95133.jpg",
-    "url": "https://www.atbmarket.com/product/suhariki-90-g-hrumteam-baget-zi-smakom-smetani-i-zeleni-mup"
-  },
-  {
-    "name": "Чипси 95 г Lay's MAX картопляні зі смаком лобстера рифлені м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 75.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/93663/catalog_list_93663.jpg",
-    "url": "https://www.atbmarket.com/product/cipsi-95-g-lays-max-kartoplani-zi-smakom-lobstera-rifleni-mup"
   },
   {
     "name": "Фігурні вироби 170г Своя лінія неглазуровані солодкі",
@@ -28776,28 +28941,6 @@
     "url": "https://www.atbmarket.com/product/nasinna-sonasnika-170g-san-sanic-smazene-ne-solone"
   },
   {
-    "name": "Чипси 110 г Lay's Baked картопляні запечені зі смаком йогурту з травами м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 105.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/57327/catalog_list_57327.png",
-    "url": "https://www.atbmarket.com/product/cipsi-110-g-lays-baked-kartoplani-zapeceni-zi-smakom-jogurtu-z-travami-mup"
-  },
-  {
-    "name": "Чипси 110 г Lay's Baked картопляні запечені зі смаком лисичок у сметані м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 105.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": false,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/57325/catalog_list_57325.png",
-    "url": "https://www.atbmarket.com/product/cipsi-110-g-lays-baked-kartoplani-zapeceni-zi-smakom-lisicok-u-smetani-mup"
-  },
-  {
     "name": "Грінки житньо-пшеничні 100 г Flint Craft Grenki зі смаком Гострі джерки хвилясті м/уп",
     "unit": "",
     "category": "Чипси, снеки",
@@ -28829,6 +28972,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/23815/catalog_list_23815.jpg",
     "url": "https://www.atbmarket.com/product/povitrani-zerna-kukurudzi-90-g-funny-sheep-soloni-z-aromatom-siru"
+  },
+  {
+    "name": "Кукурудзяні палички 55 г Cheetos зі смаком сиру",
+    "unit": "",
+    "category": "Чипси, снеки",
+    "price": 33.5,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/23397/catalog_list_23397.jpg",
+    "url": "https://www.atbmarket.com/product/kukurudzani-palicki-55-g-cheetos-zi-smakom-siru"
   },
   {
     "name": "Арахіс 70 г Своя Лінія смажений солоний в хрусткій оболонці зі смаком сиру",
@@ -28895,39 +29049,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/96269/catalog_list_96269.jpg",
     "url": "https://www.atbmarket.com/product/popkorn-90-g-svoa-linia-dla-mikrohvilovoi-peci-zi-smakom-karameli-mup"
-  },
-  {
-    "name": "Чипси 90 г Doritos кукурудзяні зі смаком сиру м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 66.7,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/120181/catalog_list_120181.png",
-    "url": "https://www.atbmarket.com/product/cipsi-90-g-doritos-kukurudzani-zi-smakom-siru-mup"
-  },
-  {
-    "name": "Попкорн 120 г Своя Лінія солоний зі смаком бекону м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 46.9,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/111091/catalog_list_111091.jpg",
-    "url": "https://www.atbmarket.com/product/popkorn-120-g-svoa-linia-solonij-zi-smakom-bekonu-mup"
-  },
-  {
-    "name": "Сухарики 90 г ХрумTeam Багет зі смаком королівського краба м/уп",
-    "unit": "",
-    "category": "Чипси, снеки",
-    "price": 32.5,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/95131/catalog_list_95131.jpg",
-    "url": "https://www.atbmarket.com/product/suhariki-90-g-hrumteam-baget-zi-smakom-korolivskogo-kraba-mup"
   },
   {
     "name": "Філе куряче су-від Бащинський підсолене охолоджене 300 г",
@@ -29390,6 +29511,17 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/3424/catalog_list_3424.jpg",
     "url": "https://www.atbmarket.com/product/kovbasa-80-g-dobrov-venecia-sv-narizka"
+  },
+  {
+    "name": "Ковбаса Ранчо Салямі Золота с/к 1с вак/упак",
+    "unit": "за кг",
+    "category": "Ковбаса і м'ясні делікатеси",
+    "price": 522.49,
+    "old_price": 633.49,
+    "discount_percent": 18,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127655/catalog_list_127655.jpg",
+    "url": "https://www.atbmarket.com/product/kovbasa-ranco-salami-zolota-sk-1s-vakupak"
   },
   {
     "name": "Ковбаса Глобино Мортаделька в/с н/о вак/упак",
@@ -29920,6 +30052,17 @@
     "url": "https://www.atbmarket.com/product/kovbasa-masna-lavkasvoa-linia-gubernatorska-sv"
   },
   {
+    "name": "Ковбаса М'ясна лавка/Своя лінія Тернопільська с/в",
+    "unit": "за кг",
+    "category": "Ковбаса і м'ясні делікатеси",
+    "price": 620.49,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/127693/catalog_list_127693.jpg",
+    "url": "https://www.atbmarket.com/product/kovbasa-masna-lavkasvoa-linia-ternopilska-sv"
+  },
+  {
     "name": "Сосиски 330 г М'яcнa лaвкa/Своя лінія До макарошків вap вак/yпaк",
     "unit": "",
     "category": "Ковбаса і м'ясні делікатеси",
@@ -30239,6 +30382,28 @@
     "url": "https://www.atbmarket.com/product/pastet-150g-dobrov-videnskij"
   },
   {
+    "name": "Балик Добров Дарницький",
+    "unit": "за кг",
+    "category": "Ковбаса і м'ясні делікатеси",
+    "price": 911.49,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/1944/catalog_list_1944.jpg",
+    "url": "https://www.atbmarket.com/product/balik-dobrov-darnickij"
+  },
+  {
+    "name": "Сосиски Добров Ласунка з вершками",
+    "unit": "за кг",
+    "category": "Ковбаса і м'ясні делікатеси",
+    "price": 513.99,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/921/catalog_list_921.jpg",
+    "url": "https://www.atbmarket.com/product/sosiski-dobrov-lasunka-z-verskami"
+  },
+  {
     "name": "Сосиски 330г Добров Молочні",
     "unit": "",
     "category": "Ковбаса і м'ясні делікатеси",
@@ -30261,15 +30426,15 @@
     "url": "https://www.atbmarket.com/product/kovbasa-dobrov-likarska-dstu-var"
   },
   {
-    "name": "Ковбаса 150г Сosta Brava Фует екстра сиров’ялена",
-    "unit": "",
+    "name": "Ковбаса Добров Брауншвейгська с/к",
+    "unit": "за кг",
     "category": "Ковбаса і м'ясні делікатеси",
-    "price": 99.9,
-    "old_price": 137.9,
-    "discount_percent": 28,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/6594/catalog_list_6594.jpg",
-    "url": "https://www.atbmarket.com/product/kovbasa-150g-sosta-brava-fuet-ekstra-sirovalena"
+    "price": 867.49,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/245/catalog_list_245.png",
+    "url": "https://www.atbmarket.com/product/kovbasa-dobrov-braunsvejgska-sk"
   },
   {
     "name": "Сало Своя лінія По-домашньому вак/упак",
@@ -30281,17 +30446,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/96245/catalog_list_96245.jpg",
     "url": "https://www.atbmarket.com/product/salo-svoa-linia-po-domasnomu-vakupak"
-  },
-  {
-    "name": "Ковбаса Ранчо Салямі Золота с/к 1с вак/упак",
-    "unit": "за кг",
-    "category": "Ковбаса і м'ясні делікатеси",
-    "price": 522.49,
-    "old_price": 633.49,
-    "discount_percent": 18,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/127655/catalog_list_127655.jpg",
-    "url": "https://www.atbmarket.com/product/kovbasa-ranco-salami-zolota-sk-1s-vakupak"
   },
   {
     "name": "Грудинка 120 г Добров Особлива к/в нарізка вак/упак",
@@ -30338,17 +30492,6 @@
     "url": "https://www.atbmarket.com/product/kovbasa-450-g-masna-gildia-antarna-vk-vs-vakupak"
   },
   {
-    "name": "Ковбаса М'ясна лавка/Своя лінія Тернопільська с/в",
-    "unit": "за кг",
-    "category": "Ковбаса і м'ясні делікатеси",
-    "price": 620.49,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/127693/catalog_list_127693.jpg",
-    "url": "https://www.atbmarket.com/product/kovbasa-masna-lavkasvoa-linia-ternopilska-sv"
-  },
-  {
     "name": "Ковбаса М'ясна лавка/Своя лінія Єврейська с/в",
     "unit": "за кг",
     "category": "Ковбаса і м'ясні делікатеси",
@@ -30393,28 +30536,6 @@
     "url": "https://www.atbmarket.com/product/kovbasa-dobrov-delikatesna-vk-vakupak"
   },
   {
-    "name": "Балик Добров Дарницький",
-    "unit": "за кг",
-    "category": "Ковбаса і м'ясні делікатеси",
-    "price": 911.49,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/1944/catalog_list_1944.jpg",
-    "url": "https://www.atbmarket.com/product/balik-dobrov-darnickij"
-  },
-  {
-    "name": "Сосиски Добров Ласунка з вершками",
-    "unit": "за кг",
-    "category": "Ковбаса і м'ясні делікатеси",
-    "price": 513.99,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/921/catalog_list_921.jpg",
-    "url": "https://www.atbmarket.com/product/sosiski-dobrov-lasunka-z-verskami"
-  },
-  {
     "name": "Сардельки Добров Свинячі",
     "unit": "за кг",
     "category": "Ковбаса і м'ясні делікатеси",
@@ -30424,17 +30545,6 @@
     "out_of_stock": true,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/410/catalog_list_410.jpg",
     "url": "https://www.atbmarket.com/product/sardelki-dobrov-svinaci"
-  },
-  {
-    "name": "Ковбаса Добров Брауншвейгська с/к",
-    "unit": "за кг",
-    "category": "Ковбаса і м'ясні делікатеси",
-    "price": 867.49,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/245/catalog_list_245.png",
-    "url": "https://www.atbmarket.com/product/kovbasa-dobrov-braunsvejgska-sk"
   },
   {
     "name": "Пюре 90г Gerber яблуко, банан та полуниця д/п",
@@ -30998,6 +31108,17 @@
     "url": "https://www.atbmarket.com/product/pure-200-g-milupa-ovoceve-z-makaronami-ta-alovicinou-spageti-boloneze-skb"
   },
   {
+    "name": "Органічні рисові хлібці 30г Hipp з чорницею та яблуком, м/уп",
+    "unit": "",
+    "category": "Дитяче харчування",
+    "price": 74.8,
+    "old_price": null,
+    "discount_percent": null,
+    "out_of_stock": false,
+    "image": "https://src.zakaz.atbmarket.com/cache/photos/117313/catalog_list_117313.jpg",
+    "url": "https://www.atbmarket.com/product/organicni-risovi-hlibci-30g-hipp-z-corniceu-ta-ablukom-mup"
+  },
+  {
     "name": "Пюре 110 г Elfik Крем-суп з куркою, д/п",
     "unit": "",
     "category": "Дитяче харчування",
@@ -31469,17 +31590,6 @@
     "out_of_stock": false,
     "image": "https://src.zakaz.atbmarket.com/cache/photos/2160/catalog_list_2160.jpg",
     "url": "https://www.atbmarket.com/product/molocna-sumis-350g-malutka-premium-1-suha-svidkogo-prigotuvanna"
-  },
-  {
-    "name": "Органічні рисові хлібці 30г Hipp з чорницею та яблуком, м/уп",
-    "unit": "",
-    "category": "Дитяче харчування",
-    "price": 74.8,
-    "old_price": null,
-    "discount_percent": null,
-    "out_of_stock": true,
-    "image": "https://src.zakaz.atbmarket.com/cache/photos/117313/catalog_list_117313.jpg",
-    "url": "https://www.atbmarket.com/product/organicni-risovi-hlibci-30g-hipp-z-corniceu-ta-ablukom-mup"
   },
   {
     "name": "Норі 15г Суши Повар для приготування суші  5 аркушів",
